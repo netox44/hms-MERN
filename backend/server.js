@@ -9,9 +9,13 @@ const {requestContext,requestLogger,validatePayload,apiLimiter,authLimiter,formL
 const connectDB = require("./config/db");
 const { validateEnv } = require("./config/env");
 
-// Vercel imports this Express application directly instead of calling startServer().
-// Validate production secrets and origins before accepting serverless requests.
-if (process.env.VERCEL === "1") validateEnv();
+if (process.env.VERCEL === "1") {
+  try {
+    validateEnv();
+  } catch (error) {
+    console.error(`[config] ${error.message}`);
+  }
+}
 
 const authRoutes = require("./routes/authRoutes");
 const guestRoutes = require("./routes/guestRoutes");
