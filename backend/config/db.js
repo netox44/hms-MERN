@@ -32,15 +32,17 @@ const connectDB = async () => {
   mongoose.set("strictQuery", true);
   mongoose.set("bufferCommands", false);
 
+  const isServerless = Boolean(process.env.VERCEL);
+
   cached.promise = mongoose.connect(mongoUri, {
     appName: "the-grandelle-api",
     serverSelectionTimeoutMS: 5000,
     connectTimeoutMS: 10000,
     socketTimeoutMS: 45000,
     heartbeatFrequencyMS: 10000,
-    maxPoolSize: 10,
-    minPoolSize: 2,
-    maxIdleTimeMS: 60000,
+    maxPoolSize: isServerless ? 5 : 10,
+    minPoolSize: isServerless ? 0 : 2,
+    maxIdleTimeMS: isServerless ? 30000 : 60000,
     waitQueueTimeoutMS: 8000,
     retryWrites: true,
     retryReads: true,

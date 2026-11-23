@@ -72,6 +72,10 @@ app.use(
         return callback(null, true);
       }
       if (allowedOrigins.includes(cleanOrigin)) return callback(null, true);
+      const isVercelOrigin = /^https:\/\/[a-z0-9-]+(?:\.[a-z0-9-]+)*\.vercel\.app$/i.test(cleanOrigin);
+      if (isVercelOrigin && process.env.ALLOW_VERCEL_ORIGINS !== "false") {
+        return callback(null, true);
+      }
       return callback(new Error("This origin is not allowed by CORS."));
     },
     credentials: true,
@@ -129,6 +133,13 @@ app.get("/", (req, res) => {
 });
 
 app.get("/api/health", async (req, res) => {
+  if (mongoose.connection.readyState !== 1) {
+    try {
+      await connectDB();
+    } catch {
+      void 0;
+    }
+  }
   const states = {
     0: "disconnected",
     1: "connected",

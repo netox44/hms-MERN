@@ -1,57 +1,121 @@
 # The Grandelle: local development and Vercel deployment
 
-## Keep the current local workflow
+## Local development
 
-The project remains split into `backend` and `frontend`. The Vercel setup does not change the local commands or Vite's `/api` proxy.
+Run the backend and frontend in two terminals.
 
-1. In one terminal, run `cd backend`, `npm install`, then `npm run dev`.
-2. In a second terminal, run `cd frontend`, `npm install`, then `npm run dev`.
-3. Open the local URL printed by Vite (normally `http://localhost:5173`).
+```bash
+cd backend
+npm install
+npm run dev
+```
 
-Keep the existing local `backend/.env` and `frontend/.env` files on your computer. They are intentionally excluded from Git and must not be uploaded to a public repository.
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+Open the Vite URL (normally `http://localhost:5173`).
+
+Local `frontend/.env` must use the Vite proxy:
+
+```env
+VITE_API_URL=/api
+VITE_SITE_URL=http://localhost:5173
+```
+
+`vite.config.js` proxies `/api` to `http://127.0.0.1:5000`. If `VITE_API_URL` points to a deployed backend, local development stops using the local API. Keep it as `/api` locally and restart Vite after changing it.
+
+Local `backend/.env` needs at least:
+
+```env
+MONGO_URI=mongodb+srv://...
+JWT_SECRET=at-least-32-random-characters
+JWT_EXPIRES_IN=7d
+FRONTEND_URL=http://localhost:5173,http://127.0.0.1:5173
+CLIENT_URL=http://localhost:5173
+```
+
+Optional email, Cloudinary and Google settings can stay empty.
 
 ## Deploy the backend to Vercel
 
-Create a Vercel project connected to the repository and set **Root Directory** to `backend`. Vercel's Express framework detection uses the existing `server.js` export directly as the serverless application. No extra API wrapper, catch-all route, or change to the local `npm run dev` command is required.
-
-Add these Environment Variables in the backend Vercel project:
+1. Import the repository as a new Vercel project.
+2. Set **Root Directory** to `backend`.
+3. Leave the framework preset on **Express** (Vercel detects it automatically). Do not set a build command or output directory.
+4. Keep `backend/server.js` as the entry point. It already exports the Express app with `module.exports = app`, which Vercel requires. Do not add an `api/` wrapper or a `vercel.json` to the backend.
+5. Add these Environment Variables in the backend project:
 
 | Variable | Value |
 | --- | --- |
 | `NODE_ENV` | `production` |
-| `MONGO_URI` | Your MongoDB Atlas connection string (use a production database) |
-| `JWT_SECRET` | A new, private random secret of at least 32 characters |
-| `JWT_EXPIRES_IN` | `7d` (or your chosen duration) |
-| `FRONTEND_URL` | The deployed frontend origin, e.g. `https://your-site.vercel.app` |
+| `MONGO_URI` | MongoDB Atlas production connection string |
+| `JWT_SECRET` | A new private secret of at least 32 characters |
+| `JWT_EXPIRES_IN` | `7d` |
+| `FRONTEND_URL` | Deployed frontend origin, for example `https://your-site.vercel.app` |
 | `CLIENT_URL` | The same deployed frontend origin |
 
-Add optional variables only when you use the corresponding features: `GOOGLE_CLIENT_ID`, the complete set of `CLOUDINARY_CLOUD_NAME`, `CLOUDINARY_API_KEY`, and `CLOUDINARY_API_SECRET`, and your SMTP `EMAIL_*` settings. Do not commit secrets or copy the contents of local `.env` files into source code.
+Optional: `GOOGLE_CLIENT_ID`, `EMAIL_HOST`, `EMAIL_PORT`, `EMAIL_USER`, `EMAIL_PASSWORD` (or legacy `EMAIL_PASS`), `EMAIL_FROM`, and the complete Cloudinary trio.
 
-Use a MongoDB Atlas replica-set deployment for booking workflows that rely on MongoDB transactions. Configure Atlas network access for the backend deployment according to your security policy; do not leave broad database access enabled unnecessarily.
+6. Deploy. Open `https://your-backend.vercel.app/api/live` and `https://your-backend.vercel.app/api/health`.
+
+If the URL returns `DEPLOYMENT_NOT_FOUND`, the deployment no longer exists. Redeploy from **Vercel → Project → Deployments → Redeploy**, or push a new commit. The project domain becomes active again after a successful deployment.
+
+If `/api/health` reports a disconnected database, check `MONGO_URI` and Atlas **Network Access**. Vercel functions use dynamic egress IPs, so Atlas normally needs `0.0.0.0/0` (or a paid static-egress setup).
+
+After the first production deployment, run the index setup once from a machine that can reach the production database:
+
+```bash
+cd backend
+npm run ensure-upgrade-indexes
+```
 
 ## Deploy the frontend to Vercel
 
-Create a second Vercel project from the same repository and set **Root Directory** to `frontend`. Vercel uses `frontend/vercel.json` to build the Vite app and rewrite browser-side routes to `index.html`.
-
-Set these frontend Environment Variables:
+1. Import the same repository as a second Vercel project.
+2. Set **Root Directory** to `frontend`.
+3. Vercel uses `frontend/vercel.json` to build the Vite app and rewrite client-side routes to `index.html`.
+4. Add these Environment Variables:
 
 | Variable | Value |
 | --- | --- |
-| `VITE_API_URL` | `https://your-backend.vercel.app/api` (the backend deployment origin plus `/api`) |
-| `VITE_SITE_URL` | The deployed frontend origin, e.g. `https://your-site.vercel.app` |
-| `VITE_GOOGLE_CLIENT_ID` | Optional; must match backend `GOOGLE_CLIENT_ID` when Google sign-in is enabled |
+| `VITE_API_URL` | `/api` (recommended) or `https://your-backend.vercel.app/api` |
+| `VITE_SITE_URL` | Deployed frontend origin, for example `https://your-site.vercel.app` |
+| `VITE_GOOGLE_CLIENT_ID` | Optional; must match backend `GOOGLE_CLIENT_ID` |
 
-After the first frontend deployment, update `FRONTEND_URL` and `CLIENT_URL` in the backend project to the final frontend domain, then redeploy the backend. Add any custom frontend domain to those same backend variables.
+5. Redeploy after changing environment variables because Vite bakes them into the build.
+
+`frontend/vercel.json` proxies `/api/*` to:
+
+```text
+https://grandlebackend.vercel.app/api/*
+```
+
+If the backend is redeployed under a different domain, update that rewrite in `frontend/vercel.json` and redeploy the frontend. Using `VITE_API_URL=/api` with this rewrite avoids browser CORS problems because requests stay on the frontend origin.
+
+## CORS
+
+The backend allows origins listed in `FRONTEND_URL` and `CLIENT_URL`. It also allows `https://*.vercel.app` origins by default so preview and production deployments work without extra configuration. Set `ALLOW_VERCEL_ORIGINS=false` to disable that fallback and require explicit origins.
+
+Custom frontend domains must be added to `FRONTEND_URL` and `CLIENT_URL` without a trailing slash.
 
 ## Deployment verification
 
-After both deployments:
+1. `https://your-backend.vercel.app/api/live` returns `{"success":true,"status":"alive"}`.
+2. `https://your-backend.vercel.app/api/health` returns `"database":"connected"`.
+3. The frontend loads rooms and can sign in.
+4. The browser Network panel shows `200` responses for `/api/...` with no CORS or mixed-content errors.
+5. Confirm Atlas, email and media dashboards show the expected production activity.
 
-1. Open `https://your-backend.vercel.app/api/live`; it should return a JSON response with `success: true` and `status: "alive"`.
-2. Open the frontend domain and test sign-in, room reservations, facility/dining reservations, offer eligibility, offer reservation submission, guest offer reservations, and manager/admin offer management.
-3. Confirm the browser's Network panel sends API requests to the backend deployment and that no CORS, 404, or mixed-content errors appear.
-4. Verify the configured MongoDB database and email/media providers from their dashboards. A green frontend build alone does not verify these third-party services.
+## Common problems
 
-## Important payment integration boundary
-
-The existing project has payment-method and advance-plan configuration, but it does not contain live Easypaisa, JazzCash, or card-gateway credentials, checkout endpoints, or signed payment webhooks. Offer reservations therefore save the guest's selected method and requested advance for staff verification; they do not charge a wallet or card. Do not mark an advance as received until a real provider callback or a verified staff workflow confirms it. A production payment gateway must be integrated separately before taking online payments.
+| Symptom | Fix |
+| --- | --- |
+| Backend URL returns `DEPLOYMENT_NOT_FOUND` | Redeploy the backend project; the old deployment was deleted |
+| Backend returns `503` and says the database is not connected | Check `MONGO_URI`, Atlas network access, and database user permissions |
+| Backend crashes at startup | `JWT_SECRET` must be at least 32 characters; `MONGO_URI` is required in production |
+| Frontend loads but API requests return `404` | Set `VITE_API_URL` correctly and update the `/api` rewrite if the backend domain changed |
+| CORS error in the browser | Add the exact frontend origin to `FRONTEND_URL` and `CLIENT_URL`, then redeploy the backend |
+| Local frontend cannot reach the API | Set local `VITE_API_URL=/api` and start the backend on port `5000` |
+| Login works for old accounts but not new ones | Emails are stored lowercase; keep lookup and storage normalized |

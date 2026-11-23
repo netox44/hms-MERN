@@ -58,10 +58,12 @@ test("development API can start without MongoDB and report degraded health", () 
   try { assert.equal(validateEnv(), true); } finally { restore(); }
 });
 
-test("production requires a database URI and an allowed frontend origin", () => {
-  const restore = setEnv({ NODE_ENV: "production", MONGO_URI: undefined, MONGODB_URI: undefined, FRONTEND_URL: undefined, JWT_SECRET: "a-valid-production-secret-with-at-least-32-characters" });
+test("production requires a database URI and allows Vercel origins without explicit frontend URLs", () => {
+  const restore = setEnv({ NODE_ENV: "production", MONGO_URI: undefined, MONGODB_URI: undefined, FRONTEND_URL: undefined, CLIENT_URL: undefined, JWT_SECRET: "a-valid-production-secret-with-at-least-32-characters" });
   try {
-    assert.throws(validateEnv, /MONGO_URI.*FRONTEND_URL|FRONTEND_URL.*MONGO_URI/);
+    assert.throws(validateEnv, /MONGO_URI/);
+    process.env.MONGO_URI = "mongodb://example.test/hotel";
+    assert.equal(validateEnv(), true);
   } finally { restore(); }
 });
 
