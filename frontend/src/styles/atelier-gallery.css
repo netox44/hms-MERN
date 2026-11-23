@@ -1,0 +1,544 @@
+﻿
+
+
+.site-shell .page-gallery,
+.site-shell .gallery-intro,
+.site-shell .gallery-collection,
+.site-shell .gallery-note {
+  color: var(--atelier-ink);
+}
+
+.site-shell .gallery-intro {
+  background: var(--atelier-paper);
+}
+
+.site-shell .gallery-intro-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  align-items: end;
+  gap: clamp(36px, 6.5vw, 96px);
+}
+
+.site-shell .gallery-intro-heading h2 {
+  margin: 12px 0 0;
+  font-size: clamp(2.5rem, 4.6vw, 4.9rem);
+}
+
+.site-shell .gallery-intro-heading h2 em {
+  color: var(--atelier-teal);
+  font-weight: 400;
+}
+
+.site-shell .gallery-intro-copy .lede {
+  margin: 0 0 22px;
+}
+
+.site-shell .gallery-intro-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px 22px;
+  padding-top: 18px;
+  border-top: 1px solid var(--atelier-line);
+}
+
+.site-shell .gallery-intro-meta span {
+  color: var(--atelier-muted);
+  font-family: var(--atelier-sans);
+  font-size: 8.5px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+
+.site-shell .gallery-collection {
+  background: var(--atelier-paper-deep);
+}
+
+.site-shell .gallery-block {
+  min-width: 0;
+}
+
+.site-shell .gallery-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 22px;
+  margin-bottom: clamp(22px, 3vw, 34px);
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--atelier-line);
+}
+
+.site-shell .gallery-filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 7px;
+  min-width: 0;
+}
+
+.site-shell .gallery-filter button {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  padding: 8px 12px;
+  color: var(--atelier-muted);
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 2px;
+  font-family: var(--atelier-sans);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  line-height: 1.3;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: color 200ms ease, background-color 200ms ease, border-color 200ms ease;
+}
+
+.site-shell .gallery-filter button:hover {
+  color: var(--atelier-forest);
+  border-color: var(--atelier-line-strong);
+}
+
+.site-shell .gallery-filter button.is-active {
+  color: var(--atelier-paper);
+  background: var(--atelier-forest);
+  border-color: var(--atelier-forest);
+}
+
+.site-shell .gallery-count {
+  flex: 0 0 auto;
+  color: var(--atelier-muted-soft);
+  font-family: var(--atelier-sans);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+
+.site-shell .gallery-grid {
+  display: block;
+  grid: none;
+  column-count: 4;
+  column-gap: 12px;
+}
+
+.site-shell .gallery-tile {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: auto;
+  min-width: 0;
+  margin: 0 0 12px;
+  padding: 0;
+  overflow: hidden;
+  break-inside: avoid;
+  page-break-inside: avoid;
+  color: var(--atelier-paper);
+  background: linear-gradient(155deg, var(--atelier-cream) 0%, var(--atelier-stone) 100%);
+  border: 0;
+  cursor: zoom-in;
+  text-align: left;
+}
+
+.site-shell .gallery-tile.is-large {
+  aspect-ratio: 4 / 5;
+}
+
+.site-shell .gallery-tile.is-wide {
+  aspect-ratio: 16 / 10;
+}
+
+.site-shell .gallery-tile.is-tall {
+  aspect-ratio: 3 / 4.4;
+}
+
+.site-shell .gallery-tile.is-small {
+  aspect-ratio: 1 / 1;
+}
+
+.site-shell .gallery-tile.is-thin {
+  aspect-ratio: 2 / 3.3;
+}
+
+.site-shell .gallery-tile.is-long {
+  aspect-ratio: 16 / 9;
+}
+
+.site-shell .gallery-tile img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: saturate(0.82) sepia(0.03);
+  transition: transform 900ms var(--atelier-ease-soft), filter 500ms ease;
+}
+
+.site-shell .gallery-tile:hover img {
+  filter: saturate(0.94) sepia(0.01);
+  transform: scale(1.04);
+}
+
+.site-shell .gallery-tile::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(0deg, rgba(26, 18, 14, 0.74) 0%, rgba(26, 18, 14, 0.03) 52%, rgba(26, 18, 14, 0.08) 100%);
+  opacity: 0.88;
+  transition: opacity 300ms ease;
+  pointer-events: none;
+}
+
+.site-shell .gallery-tile:hover::after {
+  opacity: 1;
+}
+
+.site-shell .gallery-tile-index {
+  position: absolute;
+  z-index: 1;
+  top: 13px;
+  left: 14px;
+  color: rgba(250, 246, 238, 0.82);
+  font-family: var(--atelier-sans);
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+}
+
+.site-shell .gallery-tile-info {
+  position: absolute;
+  z-index: 1;
+  right: 14px;
+  bottom: 13px;
+  left: 14px;
+  display: grid;
+  gap: 2px;
+  padding-right: 36px;
+}
+
+.site-shell .gallery-tile-info small {
+  color: rgba(250, 246, 238, 0.66);
+  font-family: var(--atelier-sans);
+  font-size: 7.5px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+.site-shell .gallery-tile-info strong {
+  color: var(--atelier-paper);
+  font-family: var(--atelier-serif);
+  font-size: clamp(1rem, 1.35vw, 1.3rem);
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.site-shell .gallery-tile-arrow {
+  position: absolute;
+  right: 0;
+  bottom: 2px;
+  display: grid;
+  width: 30px;
+  height: 30px;
+  place-items: center;
+  color: var(--atelier-paper);
+  border: 1px solid rgba(250, 246, 238, 0.38);
+  border-radius: 50%;
+  transition: color 220ms ease, background-color 220ms ease, border-color 220ms ease;
+}
+
+.site-shell .gallery-tile:hover .gallery-tile-arrow {
+  color: var(--atelier-forest);
+  background: var(--atelier-paper);
+  border-color: var(--atelier-paper);
+}
+
+.site-shell .gallery-empty {
+  display: grid;
+  justify-items: center;
+  gap: 10px;
+  padding: clamp(50px, 7vw, 86px) 24px;
+  color: var(--atelier-muted);
+  background: var(--atelier-paper);
+  border: 1px solid var(--atelier-line);
+  text-align: center;
+}
+
+.site-shell .gallery-empty-icon {
+  display: grid;
+  width: 52px;
+  height: 52px;
+  place-items: center;
+  color: var(--atelier-brass);
+  border: 1px solid var(--atelier-line);
+  border-radius: 50%;
+}
+
+.site-shell .gallery-empty h3 {
+  margin: 8px 0 0;
+  font-size: 1.8rem;
+}
+
+.site-shell .gallery-empty p {
+  max-width: 46ch;
+  margin: 0 0 10px;
+}
+
+.site-shell .gallery-note {
+  padding-block: clamp(36px, 5vw, 56px);
+  background: var(--atelier-paper);
+}
+
+.site-shell .gallery-note-inner {
+  padding-top: 22px;
+  border-top: 1px solid var(--atelier-line);
+}
+
+.site-shell .gallery-note p,
+.site-shell .gallery-disclaimer {
+  max-width: 76ch;
+  margin: 0;
+  color: var(--atelier-muted-soft);
+  font-size: 11.5px;
+  line-height: 1.7;
+}
+
+.site-shell .gallery-note a {
+  color: var(--atelier-forest);
+  text-underline-offset: 3px;
+}
+
+.site-shell .gallery-disclaimer {
+  margin-top: 22px;
+}
+
+
+
+.site-shell .lightbox {
+  position: fixed;
+  z-index: 2200;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: clamp(16px, 4vw, 56px) clamp(14px, 6vw, 96px);
+  color: var(--atelier-ink);
+  background: rgba(20, 14, 11, 0.76);
+  -webkit-backdrop-filter: blur(16px);
+  backdrop-filter: blur(16px);
+}
+
+.site-shell .lightbox-card {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+  width: fit-content;
+  min-width: min(440px, 100%);
+  max-width: min(1080px, 100%);
+  max-height: 100%;
+  overflow: hidden;
+  background: var(--atelier-paper);
+  border: 1px solid rgba(171, 129, 66, 0.42);
+  border-radius: 3px;
+  box-shadow: 0 42px 100px rgba(0, 0, 0, 0.46);
+}
+
+.site-shell .lightbox-top {
+  position: static;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 13px clamp(16px, 2vw, 22px);
+  color: var(--atelier-ink);
+  background: var(--atelier-paper);
+  border-bottom: 1px solid var(--atelier-line);
+}
+
+.site-shell .lightbox-top > div {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+
+.site-shell .lightbox-top span {
+  color: var(--atelier-brass);
+  font-family: var(--atelier-sans);
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.site-shell .lightbox-top strong {
+  color: var(--atelier-ink);
+  font-family: var(--atelier-serif);
+  font-size: clamp(1.02rem, 1.6vw, 1.32rem);
+  font-weight: 500;
+  line-height: 1.25;
+  overflow-wrap: break-word;
+}
+
+.site-shell .lightbox-top button {
+  display: grid;
+  flex: 0 0 auto;
+  width: 38px;
+  height: 38px;
+  place-items: center;
+  color: var(--atelier-ink);
+  background: transparent;
+  border: 1px solid var(--atelier-line-strong);
+  border-radius: 50%;
+  cursor: pointer;
+  transition: color 200ms ease, background-color 200ms ease, border-color 200ms ease;
+}
+
+.site-shell .lightbox-top button:hover {
+  color: var(--atelier-paper);
+  background: var(--atelier-forest);
+  border-color: var(--atelier-forest);
+}
+
+.site-shell .lightbox-figure {
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+  gap: 0;
+  min-width: 0;
+  min-height: 0;
+  margin: 0;
+  background: var(--atelier-cream);
+}
+
+.site-shell .lightbox-figure img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: min(68vh, 620px);
+  margin: 0 auto;
+  object-fit: contain;
+}
+
+.site-shell .lightbox-figure figcaption {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 10px clamp(16px, 2vw, 22px);
+  color: var(--atelier-muted);
+  background: var(--atelier-paper);
+  border-top: 1px solid var(--atelier-line);
+  font-family: var(--atelier-sans);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.site-shell .lightbox-nav {
+  position: fixed;
+  top: 50%;
+  z-index: 2;
+  display: grid;
+  width: 46px;
+  height: 46px;
+  place-items: center;
+  color: var(--atelier-paper);
+  background: rgba(26, 18, 14, 0.5);
+  border: 1px solid rgba(247, 241, 232, 0.3);
+  border-radius: 50%;
+  cursor: pointer;
+  transform: translateY(-50%);
+  transition: color 200ms ease, background-color 200ms ease, border-color 200ms ease;
+}
+
+.site-shell .lightbox-nav:hover {
+  color: var(--atelier-forest);
+  background: var(--atelier-paper);
+  border-color: var(--atelier-paper);
+}
+
+.site-shell .lightbox-nav.is-prev {
+  left: clamp(10px, 2.4vw, 34px);
+}
+
+.site-shell .lightbox-nav.is-next {
+  right: clamp(10px, 2.4vw, 34px);
+}
+
+@media (max-width: 1180px) {
+  .site-shell .gallery-grid {
+    column-count: 3;
+  }
+}
+
+@media (max-width: 900px) {
+  .site-shell .gallery-intro-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+  }
+
+  .site-shell .gallery-grid {
+    column-count: 2;
+    column-gap: 10px;
+  }
+
+  .site-shell .gallery-tile {
+    margin-bottom: 10px;
+  }
+}
+
+@media (max-width: 680px) {
+  .site-shell .gallery-toolbar {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .site-shell .gallery-grid {
+    column-count: 1;
+    column-gap: 9px;
+  }
+
+  .site-shell .gallery-tile {
+    margin-bottom: 9px;
+  }
+
+  .site-shell .gallery-tile-info strong {
+    font-size: 1.15rem;
+  }
+
+  .site-shell .lightbox {
+    padding: 60px 12px 76px;
+  }
+
+  .site-shell .lightbox-card {
+    width: 100%;
+    min-width: 0;
+    max-height: 100%;
+  }
+
+  .site-shell .lightbox-nav {
+    position: fixed;
+    top: auto;
+    bottom: 16px;
+    z-index: 2;
+    width: 42px;
+    height: 42px;
+    transform: none;
+  }
+
+  .site-shell .lightbox-nav.is-prev {
+    left: 16px;
+  }
+
+  .site-shell .lightbox-nav.is-next {
+    right: 16px;
+  }
+
+  .site-shell .lightbox-figure img {
+    max-height: min(58vh, 460px);
+  }
+}

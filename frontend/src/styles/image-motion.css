@@ -1,0 +1,159 @@
+
+
+.site-shell {
+  --grandelle-image-ease: cubic-bezier(.16, 1, .3, 1);
+  --grandelle-image-hover-duration: 1450ms;
+  --grandelle-image-hover-delay: 130ms;
+}
+
+
+.site-shell :where(
+  .room-card-media,
+  .feature-image,
+  .intro-image-a,
+  .intro-image-b,
+  .home-gallery-tile,
+  .gallery-tile,
+  .experience-card-image,
+  .dynamic-service-image,
+  .home-dining-media,
+  .home-wellness-image,
+  .spa-gallery-grid > .reveal
+) {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  background-color: #d8cfbf;
+  backface-visibility: hidden;
+}
+
+
+.site-shell :where(
+  .room-card-media img,
+  .feature-image img,
+  .intro-image-a img,
+  .intro-image-b img,
+  .home-gallery-tile img,
+  .gallery-tile img,
+  .experience-card-image img,
+  .dynamic-service-image img,
+  .home-dining-media > img,
+  .home-wellness-image img,
+  .spa-gallery-grid img
+) {
+  display: block;
+  transform: translateZ(0);
+  transform-origin: 50% 50%;
+  backface-visibility: hidden;
+  will-change: transform, scale;
+  scale: 1.008;
+  animation: grandelle-image-breathe 46s ease-in-out infinite alternate;
+  transition:
+    transform var(--grandelle-image-hover-duration) var(--grandelle-image-ease),
+    filter 1100ms ease,
+    scale var(--grandelle-image-hover-duration) var(--grandelle-image-ease);
+  transition-delay: 70ms;
+}
+
+@keyframes grandelle-image-breathe {
+  0% { scale: 1.008; }
+  100% { scale: 1.026; }
+}
+
+
+@media (hover: hover) and (pointer: fine) {
+  .site-shell :where(
+    .room-card-estate:hover .room-card-media img,
+    .feature-image:hover img,
+    .intro-image-a:hover img,
+    .intro-image-b:hover img,
+    .home-gallery-tile:hover img,
+    .gallery-tile:hover img,
+    .experience-card:hover .experience-card-image img,
+    .dynamic-service-card:hover .dynamic-service-image img,
+    .dynamic-service-image:hover img,
+    .home-dining-media:hover > img,
+    .home-wellness-image:hover img,
+    .spa-gallery-grid > .reveal:hover img
+  ) {
+    transform: translateZ(0) scale(1.035);
+    filter: saturate(1.045) contrast(1.015);
+    transition-delay: var(--grandelle-image-hover-delay);
+  }
+
+  .site-shell :where(
+    .room-card-media,
+    .feature-image,
+    .intro-image-a,
+    .intro-image-b,
+    .home-gallery-tile,
+    .gallery-tile,
+    .experience-card-image,
+    .dynamic-service-image,
+    .home-dining-media,
+    .home-wellness-image,
+    .spa-gallery-grid > .reveal
+  ):hover img {
+    transition-delay: var(--grandelle-image-hover-delay);
+  }
+}
+
+
+.site-shell :where(
+  .room-card-media,
+  .feature-image,
+  .intro-image-a,
+  .intro-image-b,
+  .home-gallery-tile,
+  .gallery-tile,
+  .experience-card-image,
+  .dynamic-service-image
+):focus-visible img {
+  transform: translateZ(0) scale(1.025);
+}
+
+
+.site-shell .cinema-hero.photo-hero.photo-hero-polished .cinema-stage:hover .cinema-frame.is-active {
+  transform: none !important;
+  transition-delay: 0s !important;
+}
+
+.site-shell .cinema-hero.photo-hero.photo-hero-polished .cinema-frame img {
+  scale: 1;
+  transition: scale 1500ms var(--grandelle-image-ease), filter 1200ms ease;
+  transition-delay: 60ms;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .site-shell .cinema-hero.photo-hero.photo-hero-polished .cinema-stage:hover .cinema-frame.is-active img {
+    scale: 1.018;
+    transition-delay: 140ms;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site-shell :where(
+    .room-card-media img,
+    .feature-image img,
+    .intro-image-a img,
+    .intro-image-b img,
+    .home-gallery-tile img,
+    .gallery-tile img,
+    .experience-card-image img,
+    .dynamic-service-image img,
+    .home-dining-media > img,
+    .home-wellness-image img,
+    .spa-gallery-grid img
+  ) {
+    animation: none !important;
+    scale: 1 !important;
+    transform: none !important;
+    transition: none !important;
+    will-change: auto;
+  }
+
+  .site-shell .cinema-hero.photo-hero.photo-hero-polished .cinema-frame img {
+    scale: 1 !important;
+    transition: none !important;
+  }
+}

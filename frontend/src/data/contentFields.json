@@ -1,0 +1,2447 @@
+{
+  "Booking.90e2fca9e9": {
+    "group": "Booking",
+    "label": "Room",
+    "default": "Room"
+  },
+  "Booking.dc21d2b4ee": {
+    "group": "Booking",
+    "label": "Arrival",
+    "default": "Arrival"
+  },
+  "Booking.0a9a13d740": {
+    "group": "Booking",
+    "label": "Departure",
+    "default": "Departure"
+  },
+  "Booking.a18eb72121": {
+    "group": "Booking",
+    "label": "Nights",
+    "default": "Nights"
+  },
+  "Booking.3c23a67045": {
+    "group": "Booking",
+    "label": "Guests",
+    "default": "Guests"
+  },
+  "Booking.6deea0f741": {
+    "group": "Booking",
+    "label": "adults",
+    "default": " adults"
+  },
+  "Booking.9227ab21cf": {
+    "group": "Booking",
+    "label": "Estimated stay",
+    "default": "Estimated stay"
+  },
+  "Booking.bc5c4e4399": {
+    "group": "Booking",
+    "label": "View my reservations",
+    "default": " View my reservations "
+  },
+  "Booking.780afa04f8": {
+    "group": "Booking",
+    "label": "Return to the house",
+    "default": "Return to the house "
+  },
+  "Booking.a68dcfbae2": {
+    "group": "Booking",
+    "label": "Return to the house",
+    "default": " Return to the house "
+  },
+  "Booking.0145218444": {
+    "group": "Booking",
+    "label": "Contact reservations",
+    "default": "Contact reservations "
+  },
+  "Booking.9aa64bc32d": {
+    "group": "Booking",
+    "label": "No payment has been taken.",
+    "default": " No payment has been taken. "
+  },
+  "Booking.1c6d889d55": {
+    "group": "Booking",
+    "label": "Book a Stay",
+    "default": "Book a Stay"
+  },
+  "Booking.64e7865957": {
+    "group": "Booking",
+    "label": "Enquire about a stay at The Grandelle in Karachi. Choose your dates, room and guests; the hotel team will confirm availability and terms.",
+    "default": "Enquire about a stay at The Grandelle in Karachi. Choose your dates, room and guests; the hotel team will confirm availability and terms."
+  },
+  "Booking.fe5c54bbae": {
+    "group": "Booking",
+    "label": "Reservations",
+    "default": "Reservations"
+  },
+  "Booking.87a325c237": {
+    "group": "Booking",
+    "label": "Begin your",
+    "default": "Begin your"
+  },
+  "Booking.688a39e916": {
+    "group": "Booking",
+    "label": "stay.",
+    "default": "stay."
+  },
+  "Booking.356a192b79": {
+    "group": "Booking",
+    "label": "1",
+    "default": "1"
+  },
+  "Booking.c83a008d4b": {
+    "group": "Booking",
+    "label": "Dates & room",
+    "default": " Dates & room"
+  },
+  "Booking.da4b9237ba": {
+    "group": "Booking",
+    "label": "2",
+    "default": "2"
+  },
+  "Booking.b5e1db95c8": {
+    "group": "Booking",
+    "label": "Your details",
+    "default": " Your details"
+  },
+  "Booking.e97cc54395": {
+    "group": "Booking",
+    "label": "Step one",
+    "default": "Step one"
+  },
+  "Booking.d582fde4c8": {
+    "group": "Booking",
+    "label": "When would you like to arrive?",
+    "default": "When would you like to arrive?"
+  },
+  "Booking.2564939be2": {
+    "group": "Booking",
+    "label": "Rates are per room, per night. Taxes, fees and optional extras are confirmed by the hotel.",
+    "default": "Rates are per room, per night. Taxes, fees and optional extras are confirmed by the hotel."
+  },
+  "Booking.b30661b5fa": {
+    "group": "Booking",
+    "label": "Arrival",
+    "default": " Arrival"
+  },
+  "Booking.b4ad685a4f": {
+    "group": "Booking",
+    "label": "Departure",
+    "default": " Departure"
+  },
+  "Booking.3c3134d120": {
+    "group": "Booking",
+    "label": "Adults",
+    "default": " Adults"
+  },
+  "Booking.0cd62f3761": {
+    "group": "Booking",
+    "label": "Children",
+    "default": " Children"
+  },
+  "Booking.c1f53a9a0d": {
+    "group": "Booking",
+    "label": "Choose an available room",
+    "default": "Choose an available room"
+  },
+  "Booking.ab3de304ac": {
+    "group": "Booking",
+    "label": "Checking the room calendar…",
+    "default": "Checking the room calendar…"
+  },
+  "Booking.eb2ff84178": {
+    "group": "Booking",
+    "label": "No rooms are available for these dates and guest count.",
+    "default": "No rooms are available for these dates and guest count."
+  },
+  "Booking.d5e55dc7bf": {
+    "group": "Booking",
+    "label": "Change the dates or contact reservations for assistance.",
+    "default": "Change the dates or contact reservations for assistance."
+  },
+  "Booking.da39a3ee5e": {
+    "group": "Booking",
+    "label": "",
+    "default": ""
+  },
+  "Booking.fc5e5bdcd5": {
+    "group": "Booking",
+    "label": "No image",
+    "default": "No image"
+  },
+  "Booking.c2d5c8a8a1": {
+    "group": "Booking",
+    "label": "/ night",
+    "default": " / night"
+  },
+  "Booking.17b61d7b62": {
+    "group": "Booking",
+    "label": "Sleeps",
+    "default": "Sleeps "
+  },
+  "Booking.e2edc56d1d": {
+    "group": "Booking",
+    "label": "Continue",
+    "default": " Continue "
+  },
+  "Booking.16bb8dfc44": {
+    "group": "Booking",
+    "label": "Step two",
+    "default": "Step two"
+  },
+  "Booking.ca27b75468": {
+    "group": "Booking",
+    "label": "Full name *",
+    "default": "Full name *"
+  },
+  "Booking.2f3cc04fc9": {
+    "group": "Booking",
+    "label": "Email *",
+    "default": " Email *"
+  },
+  "Booking.fbadb22cc4": {
+    "group": "Booking",
+    "label": "Telephone",
+    "default": "Telephone"
+  },
+  "Booking.2f3b392369": {
+    "group": "Booking",
+    "label": "Optional, but helpful",
+    "default": "Optional, but helpful"
+  },
+  "Booking.6d4e269d60": {
+    "group": "Booking",
+    "label": "Edit profile",
+    "default": "Edit profile "
+  },
+  "Booking.9253b748bb": {
+    "group": "Booking",
+    "label": "Special requests or questions",
+    "default": "Special requests or questions"
+  },
+  "Booking.c5cd67c451": {
+    "group": "Booking",
+    "label": "Prefer an instant confirmation?",
+    "default": " Prefer an instant confirmation? "
+  },
+  "Booking.ada2e9e96f": {
+    "group": "Booking",
+    "label": "Sign in",
+    "default": "Sign in"
+  },
+  "Booking.bc4970713a": {
+    "group": "Booking",
+    "label": "or",
+    "default": " or"
+  },
+  "Booking.f757da8c9f": {
+    "group": "Booking",
+    "label": "create an account",
+    "default": "create an account"
+  },
+  "Booking.a8d7949b3b": {
+    "group": "Booking",
+    "label": "before booking.",
+    "default": " before booking. "
+  },
+  "Booking.1550196204": {
+    "group": "Booking",
+    "label": "Back",
+    "default": " Back "
+  },
+  "Booking.e4e13504f3": {
+    "group": "Booking",
+    "label": "Your stay",
+    "default": "Your stay"
+  },
+  "Booking.36b16b84c2": {
+    "group": "Booking",
+    "label": "Room image unavailable",
+    "default": "Room image unavailable"
+  },
+  "Booking.fc50c662c3": {
+    "group": "Booking",
+    "label": "Room",
+    "default": "Room "
+  },
+  "Booking.cef5e8830a": {
+    "group": "Booking",
+    "label": "· Sleeps",
+    "default": " · Sleeps "
+  },
+  "Booking.3e21bec0e1": {
+    "group": "Booking",
+    "label": "+",
+    "default": " + "
+  },
+  "Booking.e965750121": {
+    "group": "Booking",
+    "label": "1 room ·",
+    "default": "1 room · "
+  },
+  "Booking.a4ec729c1e": {
+    "group": "Booking",
+    "label": "night",
+    "default": " night"
+  },
+  "Booking.9d920d5876": {
+    "group": "Booking",
+    "label": "Live dates checked before continuing",
+    "default": " Live dates checked before continuing"
+  },
+  "Booking.564d69d7ac": {
+    "group": "Booking",
+    "label": "Rates supplied by the hotel inventory",
+    "default": " Rates supplied by the hotel inventory"
+  },
+  "Booking.1331719cf3": {
+    "group": "Booking",
+    "label": "Payment arranged with reservations",
+    "default": " Payment arranged with reservations"
+  },
+  "Booking.b53b280fcb": {
+    "group": "Booking",
+    "label": "Need help?",
+    "default": " Need help? "
+  },
+  "Booking.89f2c365e6": {
+    "group": "Booking",
+    "label": "Contact the reservations team",
+    "default": "Contact the reservations team"
+  },
+  "Booking.94c67da09e": {
+    "group": "Booking",
+    "label": ".",
+    "default": ". "
+  },
+  "Contact.b37456c453": {
+    "group": "Contact",
+    "label": "Contact",
+    "default": "Contact"
+  },
+  "Contact.3a0d9f42ae": {
+    "group": "Contact",
+    "label": "Contact The Grandelle in Karachi for reservation enquiries, hotel services and arrival information.",
+    "default": "Contact The Grandelle in Karachi for reservation enquiries, hotel services and arrival information."
+  },
+  "Contact.dc6772199c": {
+    "group": "Contact",
+    "label": "We are here,",
+    "default": "We are here,"
+  },
+  "Contact.9b7a7974a2": {
+    "group": "Contact",
+    "label": "quietly.",
+    "default": "quietly."
+  },
+  "Contact.e67ac32cda": {
+    "group": "Contact",
+    "label": "For reservations, hotel services, arrival information or a general question, send the team a message using the form below.",
+    "default": "For reservations, hotel services, arrival information or a general question, send the team a message using the form below."
+  },
+  "Contact.4db65d3ae1": {
+    "group": "Contact",
+    "label": "Reservation enquiries",
+    "default": "Reservation enquiries"
+  },
+  "Contact.78fab101c0": {
+    "group": "Contact",
+    "label": "Guest services",
+    "default": "Guest services"
+  },
+  "Contact.3c78896e6b": {
+    "group": "Contact",
+    "label": "Karachi, Pakistan",
+    "default": "Karachi, Pakistan"
+  },
+  "Contact.d72c64cead": {
+    "group": "Contact",
+    "label": "The house",
+    "default": "The house"
+  },
+  "Contact.215461f052": {
+    "group": "Contact",
+    "label": "Speak to a person",
+    "default": "Speak to a person"
+  },
+  "Contact.528d2c74dc": {
+    "group": "Contact",
+    "label": "Send your question through the secure contact form. The team can confirm current availability, rates, contact details and arrival instructions before you make plans.",
+    "default": " Send your question through the secure contact form. The team can confirm current availability, rates, contact details and arrival instructions before you make plans. "
+  },
+  "Contact.21252b9fc2": {
+    "group": "Contact",
+    "label": "Hotel location",
+    "default": "Hotel location"
+  },
+  "Contact.8c10ba3e9f": {
+    "group": "Contact",
+    "label": "The full street address, arrival time, departure time and any transfer arrangements are confirmed by the hotel team.",
+    "default": " The full street address, arrival time, departure time and any transfer arrangements are confirmed by the hotel team. "
+  },
+  "Contact.8b18ff077a": {
+    "group": "Contact",
+    "label": "Message received",
+    "default": "Message received"
+  },
+  "Contact.174534c6b3": {
+    "group": "Contact",
+    "label": "Thank you.",
+    "default": "Thank you."
+  },
+  "Contact.91646d2815": {
+    "group": "Contact",
+    "label": "Send another message",
+    "default": " Send another message "
+  },
+  "Contact.32d5db4c0f": {
+    "group": "Contact",
+    "label": "Write to us",
+    "default": "Write to us"
+  },
+  "Contact.dc2661eea8": {
+    "group": "Contact",
+    "label": "Send a message",
+    "default": "Send a message"
+  },
+  "Contact.affcb70743": {
+    "group": "Contact",
+    "label": "Fields marked with an asterisk are required.",
+    "default": "Fields marked with an asterisk are required."
+  },
+  "Contact.d145bb8309": {
+    "group": "Contact",
+    "label": "Name *",
+    "default": "Name *"
+  },
+  "Contact.604e4bff22": {
+    "group": "Contact",
+    "label": "Email *",
+    "default": "Email *"
+  },
+  "Contact.e7c6a032ad": {
+    "group": "Contact",
+    "label": "Subject *",
+    "default": "Subject *"
+  },
+  "Contact.182f3c4f05": {
+    "group": "Contact",
+    "label": "A stay, a table, a transfer…",
+    "default": "A stay, a table, a transfer…"
+  },
+  "Contact.8addb89125": {
+    "group": "Contact",
+    "label": "Message *",
+    "default": "Message *"
+  },
+  "Contact.1df4f4bff7": {
+    "group": "Contact",
+    "label": "Tell us a little about what you have in mind.",
+    "default": "Tell us a little about what you have in mind."
+  },
+  "Contact.70255cf0f6": {
+    "group": "Contact",
+    "label": "We use your details only to answer your message. No newsletters unless you ask.",
+    "default": " We use your details only to answer your message. No newsletters unless you ask. "
+  },
+  "Contact.9741ee4f14": {
+    "group": "Contact",
+    "label": "Before you write",
+    "default": "Before you write"
+  },
+  "Contact.e6eeac7ff0": {
+    "group": "Contact",
+    "label": "Questions we are often asked",
+    "default": "Questions we are often asked"
+  },
+  "Contact.a979ef10cc": {
+    "group": "Contact",
+    "label": "+",
+    "default": "+"
+  },
+  "Dining.dd2e0a1464": {
+    "group": "Dining",
+    "label": "Dining",
+    "default": "Dining"
+  },
+  "Dining.98fef4924c": {
+    "group": "Dining",
+    "label": "Explore the dining venues and food experiences currently published by The Grandelle.",
+    "default": "Explore the dining venues and food experiences currently published by The Grandelle."
+  },
+  "Dining.261b1793b6": {
+    "group": "Dining",
+    "label": "A place for",
+    "default": "A place for"
+  },
+  "Dining.5e06e89785": {
+    "group": "Dining",
+    "label": "good company.",
+    "default": "good company."
+  },
+  "Dining.05ace158d3": {
+    "group": "Dining",
+    "label": "Discover the dining options at The Grandelle, from leisurely breakfasts to evening tables.",
+    "default": "Discover the dining options at The Grandelle, from leisurely breakfasts to evening tables."
+  },
+  "Dining.d31156e14a": {
+    "group": "Dining",
+    "label": "Dining catalogue",
+    "default": "Dining catalogue"
+  },
+  "Dining.b4b8de30fd": {
+    "group": "Dining",
+    "label": "Current availability",
+    "default": "Current availability"
+  },
+  "Dining.4e642007ba": {
+    "group": "Dining",
+    "label": "Guest enquiries",
+    "default": "Guest enquiries"
+  },
+  "Dining.097f4d0114": {
+    "group": "Dining",
+    "label": "At the table",
+    "default": "At the table"
+  },
+  "Dining.f0c7dbf597": {
+    "group": "Dining",
+    "label": "Food brings",
+    "default": "Food brings"
+  },
+  "Dining.3b24d16188": {
+    "group": "Dining",
+    "label": "people together.",
+    "default": "people together."
+  },
+  "Dining.5967c81c35": {
+    "group": "Dining",
+    "label": "The Grandelle’s dining programme brings people together around the table.",
+    "default": "The Grandelle’s dining programme brings people together around the table."
+  },
+  "Dining.ab133381a6": {
+    "group": "Dining",
+    "label": "For current menus, dietary requirements, table arrangements and private dining, contact the team directly.",
+    "default": "For current menus, dietary requirements, table arrangements and private dining, contact the team directly."
+  },
+  "Dining.08204ef792": {
+    "group": "Dining",
+    "label": "Make a dining enquiry",
+    "default": "Make a dining enquiry "
+  },
+  "Dining.fa55460896": {
+    "group": "Dining",
+    "label": "Our restaurants",
+    "default": "Our restaurants"
+  },
+  "Dining.636a30b032": {
+    "group": "Dining",
+    "label": "Dining & restaurants",
+    "default": "Dining & restaurants"
+  },
+  "Dining.dbabd1d27e": {
+    "group": "Dining",
+    "label": "A selection of dining venues and food experiences to enjoy during your stay.",
+    "default": "A selection of dining venues and food experiences to enjoy during your stay."
+  },
+  "Dining.bdcbaeacb2": {
+    "group": "Dining",
+    "label": "No dining venues listed",
+    "default": "No dining venues listed"
+  },
+  "Dining.197dca06f3": {
+    "group": "Dining",
+    "label": "Please contact us for current dining options.",
+    "default": "Please contact us for current dining options."
+  },
+  "Experiences.fa21c55066": {
+    "group": "Experiences",
+    "label": "Experiences & Activities",
+    "default": "Experiences & Activities"
+  },
+  "Experiences.0268c9d978": {
+    "group": "Experiences",
+    "label": "Discover hotel experiences and activities currently published by The Grandelle.",
+    "default": "Discover hotel experiences and activities currently published by The Grandelle."
+  },
+  "Experiences.5227125821": {
+    "group": "Experiences",
+    "label": "Experiences",
+    "default": "Experiences"
+  },
+  "Experiences.c718be4168": {
+    "group": "Experiences",
+    "label": "Choose your",
+    "default": "Choose your"
+  },
+  "Experiences.2288a0fb25": {
+    "group": "Experiences",
+    "label": "own pace.",
+    "default": "own pace."
+  },
+  "Experiences.32f3b6a945": {
+    "group": "Experiences",
+    "label": "Explore activities and experiences at The Grandelle, from quiet afternoons to days out.",
+    "default": "Explore activities and experiences at The Grandelle, from quiet afternoons to days out."
+  },
+  "Experiences.a1c5f7bc2e": {
+    "group": "Experiences",
+    "label": "Guest experiences",
+    "default": "Guest experiences"
+  },
+  "Experiences.b4b8de30fd": {
+    "group": "Experiences",
+    "label": "Current availability",
+    "default": "Current availability"
+  },
+  "Experiences.04fcd2bfb7": {
+    "group": "Experiences",
+    "label": "On request",
+    "default": "On request"
+  },
+  "Experiences.b965ae66fc": {
+    "group": "Experiences",
+    "label": "Explore",
+    "default": "Explore"
+  },
+  "Experiences.32a8762bad": {
+    "group": "Experiences",
+    "label": "Experiences & activities",
+    "default": "Experiences & activities"
+  },
+  "Experiences.c37129202a": {
+    "group": "Experiences",
+    "label": "A selection of experiences to enjoy during your stay. Choose an item to send an enquiry.",
+    "default": "A selection of experiences to enjoy during your stay. Choose an item to send an enquiry."
+  },
+  "Experiences.fc9bc61c3a": {
+    "group": "Experiences",
+    "label": "No experiences listed",
+    "default": "No experiences listed"
+  },
+  "Experiences.03c0fb411d": {
+    "group": "Experiences",
+    "label": "Please contact us for current activities.",
+    "default": "Please contact us for current activities."
+  },
+  "Experiences.de3abfbbd1": {
+    "group": "Experiences",
+    "label": "Plan around your stay",
+    "default": "Plan around your stay"
+  },
+  "Experiences.950b037d8a": {
+    "group": "Experiences",
+    "label": "Make time for",
+    "default": "Make time for"
+  },
+  "Experiences.58adbe60c3": {
+    "group": "Experiences",
+    "label": "what matters.",
+    "default": "what matters."
+  },
+  "Experiences.11f659edaf": {
+    "group": "Experiences",
+    "label": "Schedules and seasonal activities can change. Ask the hotel team about current offerings, age requirements and advance reservations.",
+    "default": "Schedules and seasonal activities can change. Ask the hotel team about current offerings, age requirements and advance reservations."
+  },
+  "Experiences.49a875d0ac": {
+    "group": "Experiences",
+    "label": "Ask about activities",
+    "default": "Ask about activities "
+  },
+  "GalleryPage.9c30a3485a": {
+    "group": "GalleryPage",
+    "label": "Gallery",
+    "default": "Gallery"
+  },
+  "GalleryPage.ed92422eba": {
+    "group": "GalleryPage",
+    "label": "Browse the hotel's curated illustrative imagery and photographs uploaded by the hotel team.",
+    "default": "Browse the hotel's curated illustrative imagery and photographs uploaded by the hotel team."
+  },
+  "GalleryPage.5a47c007ef": {
+    "group": "GalleryPage",
+    "label": "A house",
+    "default": "A house"
+  },
+  "GalleryPage.7a6dfb691d": {
+    "group": "GalleryPage",
+    "label": "in pictures.",
+    "default": "in pictures."
+  },
+  "GalleryPage.5065c69fd1": {
+    "group": "GalleryPage",
+    "label": "A considered look at the house, its rooms and the grounds.",
+    "default": "A considered look at the house, its rooms and the grounds."
+  },
+  "GalleryPage.f514e12eac": {
+    "group": "GalleryPage",
+    "label": "images",
+    "default": " images"
+  },
+  "GalleryPage.18792e09ed": {
+    "group": "GalleryPage",
+    "label": "Hotel media library",
+    "default": "Hotel media library"
+  },
+  "GalleryPage.36bf13eca4": {
+    "group": "GalleryPage",
+    "label": "Illustrative editorial imagery",
+    "default": "Illustrative editorial imagery"
+  },
+  "GalleryPage.5caad02b27": {
+    "group": "GalleryPage",
+    "label": "Some editorial images are illustrative and may not depict the property. Uploaded media is provided by the hotel team. For press and media enquiries, please use the",
+    "default": " Some editorial images are illustrative and may not depict the property. Uploaded media is provided by the hotel team. For press and media enquiries, please use the "
+  },
+  "GalleryPage.b2ad1ca2e3": {
+    "group": "GalleryPage",
+    "label": "contact form",
+    "default": "contact form"
+  },
+  "GalleryPage.94c67da09e": {
+    "group": "GalleryPage",
+    "label": ".",
+    "default": ". "
+  },
+  "Gardens.6f9eed8275": {
+    "group": "Gardens",
+    "label": "Gardens & Facilities",
+    "default": "Gardens & Facilities"
+  },
+  "Gardens.3380162727": {
+    "group": "Gardens",
+    "label": "Explore outdoor spaces and facilities currently listed by The Grandelle.",
+    "default": "Explore outdoor spaces and facilities currently listed by The Grandelle."
+  },
+  "Gardens.79ea38f045": {
+    "group": "Gardens",
+    "label": "Outdoor spaces",
+    "default": "Outdoor spaces"
+  },
+  "Gardens.57ff7208dc": {
+    "group": "Gardens",
+    "label": "A little room",
+    "default": "A little room"
+  },
+  "Gardens.6aba08728b": {
+    "group": "Gardens",
+    "label": "to breathe.",
+    "default": "to breathe."
+  },
+  "Gardens.ebdb654f39": {
+    "group": "Gardens",
+    "label": "Discover the outdoor spaces and facilities that shape a stay at The Grandelle.",
+    "default": "Discover the outdoor spaces and facilities that shape a stay at The Grandelle."
+  },
+  "Gardens.533d0c164a": {
+    "group": "Gardens",
+    "label": "Hotel facilities",
+    "default": "Hotel facilities"
+  },
+  "Gardens.cfcc6d321e": {
+    "group": "Gardens",
+    "label": "Current listings",
+    "default": "Current listings"
+  },
+  "Gardens.3fad6560cf": {
+    "group": "Gardens",
+    "label": "Guest information",
+    "default": "Guest information"
+  },
+  "Gardens.0fd0ae16d4": {
+    "group": "Gardens",
+    "label": "The grounds",
+    "default": "The grounds"
+  },
+  "Gardens.967e947341": {
+    "group": "Gardens",
+    "label": "Space to slow",
+    "default": "Space to slow"
+  },
+  "Gardens.c0692c8e10": {
+    "group": "Gardens",
+    "label": "the day down.",
+    "default": "the day down."
+  },
+  "Gardens.9cfd6e31f0": {
+    "group": "Gardens",
+    "label": "Time outdoors can be a welcome part of a hotel stay.",
+    "default": "Time outdoors can be a welcome part of a hotel stay."
+  },
+  "Gardens.6a20fee48b": {
+    "group": "Gardens",
+    "label": "From quiet corners to open-air spaces, these are the places to slow down and take in the day.",
+    "default": "From quiet corners to open-air spaces, these are the places to slow down and take in the day."
+  },
+  "Gardens.629760fcaa": {
+    "group": "Gardens",
+    "label": "Ask about facilities",
+    "default": "Ask about facilities "
+  },
+  "Gardens.a7619994a0": {
+    "group": "Gardens",
+    "label": "Outdoor spaces",
+    "default": "Outdoor spaces"
+  },
+  "Gardens.130af10529": {
+    "group": "Gardens",
+    "label": "Facilities & outdoor spaces",
+    "default": "Facilities & outdoor spaces"
+  },
+  "Gardens.6fdc93ff8c": {
+    "group": "Gardens",
+    "label": "A closer look at the facilities and outdoor spaces available during your stay.",
+    "default": "A closer look at the facilities and outdoor spaces available during your stay."
+  },
+  "Gardens.e81e4e2991": {
+    "group": "Gardens",
+    "label": "No facilities listed",
+    "default": "No facilities listed"
+  },
+  "Gardens.e1860c6cb4": {
+    "group": "Gardens",
+    "label": "Please contact us for current facility information.",
+    "default": "Please contact us for current facility information."
+  },
+  "Gardens.a56512d03b": {
+    "group": "Gardens",
+    "label": "Illustrative imagery. Confirm the hotel's current facilities and amenities directly before making plans.",
+    "default": "Illustrative imagery. Confirm the hotel's current facilities and amenities directly before making plans."
+  },
+  "Home.b038d95f44": {
+    "group": "Home",
+    "label": "Hotel & Guest Experience in Karachi",
+    "default": "Hotel & Guest Experience in Karachi"
+  },
+  "Home.9bffef1dc6": {
+    "group": "Home",
+    "label": "Explore The Grandelle, browse live room inventory, check availability and manage your stay.",
+    "default": "Explore The Grandelle, browse live room inventory, check availability and manage your stay."
+  },
+  "Home.d72c64cead": {
+    "group": "Home",
+    "label": "The house",
+    "default": "The house"
+  },
+  "Home.d9e4eb52fe": {
+    "group": "Home",
+    "label": "Not a hotel.",
+    "default": " Not a hotel. "
+  },
+  "Home.df56d5b6af": {
+    "group": "Home",
+    "label": "A house that welcomes.",
+    "default": "A house that welcomes."
+  },
+  "Home.d5d9693158": {
+    "group": "Home",
+    "label": "The Grandelle brings together considered interiors, attentive service and carefully maintained spaces for a restful stay.",
+    "default": " The Grandelle brings together considered interiors, attentive service and carefully maintained spaces for a restful stay. "
+  },
+  "Home.a2f6e2c82c": {
+    "group": "Home",
+    "label": "A place for slow mornings, meaningful gatherings and time that feels entirely your own. Discover the spaces, the table and the thoughtful details that make a stay yours.",
+    "default": " A place for slow mornings, meaningful gatherings and time that feels entirely your own. Discover the spaces, the table and the thoughtful details that make a stay yours. "
+  },
+  "Home.88aa947c71": {
+    "group": "Home",
+    "label": "Our story",
+    "default": " Our story "
+  },
+  "Home.2327c1d5b5": {
+    "group": "Home",
+    "label": "Explore the rooms",
+    "default": " Explore the rooms "
+  },
+  "Home.9c80dad2a6": {
+    "group": "Home",
+    "label": "Illustrative hotel interior",
+    "default": "Illustrative hotel interior"
+  },
+  "Home.81791e410a": {
+    "group": "Home",
+    "label": "01 — Interior detail",
+    "default": "01 — Interior detail"
+  },
+  "Home.81c762ce3b": {
+    "group": "Home",
+    "label": "Illustrative hotel seating area",
+    "default": "Illustrative hotel seating area"
+  },
+  "Home.fd99f3b30e": {
+    "group": "Home",
+    "label": "02 — A quiet corner",
+    "default": "02 — A quiet corner"
+  },
+  "Home.ae768f766f": {
+    "group": "Home",
+    "label": "Stay",
+    "default": "Stay"
+  },
+  "Home.682d1263bf": {
+    "group": "Home",
+    "label": "Well",
+    "default": "Well"
+  },
+  "Home.35eaeced0d": {
+    "group": "Home",
+    "label": "At The Grandelle",
+    "default": "At The Grandelle"
+  },
+  "Home.18a1871efa": {
+    "group": "Home",
+    "label": "Rooms & suites",
+    "default": "Rooms & suites"
+  },
+  "Home.753b0e1b7c": {
+    "group": "Home",
+    "label": "Rooms in residence",
+    "default": "Rooms in residence"
+  },
+  "Home.d2be55dc83": {
+    "group": "Home",
+    "label": "Considered spaces to retreat, recharge and make yourself at home. Explore our rooms, then choose the stay that feels right for you.",
+    "default": "Considered spaces to retreat, recharge and make yourself at home. Explore our rooms, then choose the stay that feels right for you."
+  },
+  "Home.e397bb657c": {
+    "group": "Home",
+    "label": "Contact our reservations team for current room information.",
+    "default": "Contact our reservations team for current room information."
+  },
+  "Home.d33d6ae842": {
+    "group": "Home",
+    "label": "Illustrative dining setting",
+    "default": "Illustrative dining setting"
+  },
+  "Home.0939a5fa3c": {
+    "group": "Home",
+    "label": "The kitchen",
+    "default": "The kitchen"
+  },
+  "Home.22605edbd3": {
+    "group": "Home",
+    "label": "Food with a",
+    "default": "Food with a"
+  },
+  "Home.a5af48ea5f": {
+    "group": "Home",
+    "label": "sense of place.",
+    "default": "sense of place."
+  },
+  "Home.06165caef8": {
+    "group": "Home",
+    "label": "The restaurants",
+    "default": " The restaurants "
+  },
+  "Home.dd2e0a1464": {
+    "group": "Home",
+    "label": "Dining",
+    "default": "Dining"
+  },
+  "Home.ce1b69e443": {
+    "group": "Home",
+    "label": "For current dining options, menu details and availability, please speak with our hotel team.",
+    "default": "For current dining options, menu details and availability, please speak with our hotel team."
+  },
+  "Home.108f007846": {
+    "group": "Home",
+    "label": "Menus, dietary options, service hours and table arrangements are confirmed by the hotel team.",
+    "default": "Menus, dietary options, service hours and table arrangements are confirmed by the hotel team."
+  },
+  "Home.8f2c21c1a1": {
+    "group": "Home",
+    "label": "Illustrative outdoor water setting",
+    "default": "Illustrative outdoor water setting"
+  },
+  "Home.6ad01d289f": {
+    "group": "Home",
+    "label": "Gardens & pool",
+    "default": "Gardens & pool"
+  },
+  "Home.82f8af69c0": {
+    "group": "Home",
+    "label": "A pause in the open air",
+    "default": "A pause in the open air"
+  },
+  "Home.e147791774": {
+    "group": "Home",
+    "label": " Step outside into the gardens and pool, with quiet corners and open-air spaces for your stay. ",
+    "default": " Step outside into the gardens and pool, with quiet corners and open-air spaces for your stay. "
+  },
+  "Home.e96bb58217": {
+    "group": "Home",
+    "label": "Please contact us for the latest facilities information.",
+    "default": "Please contact us for the latest facilities information."
+  },
+  "Home.a1a4ccf93f": {
+    "group": "Home",
+    "label": "Explore the grounds",
+    "default": " Explore the grounds "
+  },
+  "Home.9585643bc5": {
+    "group": "Home",
+    "label": "Illustrative wellness setting",
+    "default": "Illustrative wellness setting"
+  },
+  "Home.a15ab6af24": {
+    "group": "Home",
+    "label": "Spa & wellness",
+    "default": "Spa & wellness"
+  },
+  "Home.abe1c9cba1": {
+    "group": "Home",
+    "label": "An old idea of",
+    "default": "An old idea of"
+  },
+  "Home.75de64725c": {
+    "group": "Home",
+    "label": "feeling well.",
+    "default": "feeling well."
+  },
+  "Home.9b0640a3d0": {
+    "group": "Home",
+    "label": " Make time for yourself with the wellness services available during your stay. Contact the team to arrange a treatment. ",
+    "default": " Make time for yourself with the wellness services available during your stay. Contact the team to arrange a treatment. "
+  },
+  "Home.bafb0f89da": {
+    "group": "Home",
+    "label": "Please contact us for current wellness services.",
+    "default": "Please contact us for current wellness services."
+  },
+  "Home.409f8ed41a": {
+    "group": "Home",
+    "label": "The spa",
+    "default": " The spa "
+  },
+  "Home.e6d7506304": {
+    "group": "Home",
+    "label": "Days at Grandelle",
+    "default": "Days at Grandelle"
+  },
+  "Home.a8c77bb909": {
+    "group": "Home",
+    "label": "Nothing to do, plenty to choose",
+    "default": "Nothing to do, plenty to choose"
+  },
+  "Home.f5bf9eab71": {
+    "group": "Home",
+    "label": "Browse the activities and experiences currently offered by the hotel. Schedules and availability are confirmed on enquiry.",
+    "default": "Browse the activities and experiences currently offered by the hotel. Schedules and availability are confirmed on enquiry."
+  },
+  "Home.5b5aafe6b9": {
+    "group": "Home",
+    "label": "Experience",
+    "default": "Experience"
+  },
+  "Home.543733c163": {
+    "group": "Home",
+    "label": "Please contact us for current experiences.",
+    "default": "Please contact us for current experiences."
+  },
+  "Home.f97a228488": {
+    "group": "Home",
+    "label": "The gallery",
+    "default": "The gallery"
+  },
+  "Home.e2a4f6814e": {
+    "group": "Home",
+    "label": "A house in pictures",
+    "default": "A house in pictures"
+  },
+  "Home.5e03b3326a": {
+    "group": "Home",
+    "label": "Your stay begins here",
+    "default": "Your stay begins here"
+  },
+  "Home.2342b0202c": {
+    "group": "Home",
+    "label": "Come for a night.",
+    "default": "Come for a night."
+  },
+  "Home.775b0ec50a": {
+    "group": "Home",
+    "label": "Stay for the quiet.",
+    "default": "Stay for the quiet."
+  },
+  "Home.f8f2c512c5": {
+    "group": "Home",
+    "label": "Tell us when you would like to arrive. We will reply personally with availability and a little about the house.",
+    "default": " Tell us when you would like to arrive. We will reply personally with availability and a little about the house. "
+  },
+  "Home.89beaed96c": {
+    "group": "Home",
+    "label": "Enquire about a stay",
+    "default": " Enquire about a stay "
+  },
+  "Home.4cd814596b": {
+    "group": "Home",
+    "label": "Contact reservations",
+    "default": "Contact reservations"
+  },
+  "Hotel.a424a5b26f": {
+    "group": "Hotel",
+    "label": "The House — Our Story & Hospitality",
+    "default": "The House — Our Story & Hospitality"
+  },
+  "Hotel.46e6ad022f": {
+    "group": "Hotel",
+    "label": "Discover The Grandelle's approach to thoughtful hospitality, live room inventory and guest services in Karachi.",
+    "default": "Discover The Grandelle's approach to thoughtful hospitality, live room inventory and guest services in Karachi."
+  },
+  "Hotel.d72c64cead": {
+    "group": "Hotel",
+    "label": "The house",
+    "default": "The house"
+  },
+  "Hotel.f574a23e0a": {
+    "group": "Hotel",
+    "label": "A place to pause,",
+    "default": "A place to pause,"
+  },
+  "Hotel.f96e38df80": {
+    "group": "Hotel",
+    "label": "and feel at home.",
+    "default": "and feel at home."
+  },
+  "Hotel.8d46354166": {
+    "group": "Hotel",
+    "label": "Thoughtful hospitality",
+    "default": "Thoughtful hospitality"
+  },
+  "Hotel.693a505831": {
+    "group": "Hotel",
+    "label": "Guest-first service",
+    "default": "Guest-first service"
+  },
+  "Hotel.f09011b0e8": {
+    "group": "Hotel",
+    "label": "Our approach",
+    "default": "Our approach"
+  },
+  "Hotel.2322e841f7": {
+    "group": "Hotel",
+    "label": "Hospitality that",
+    "default": "Hospitality that"
+  },
+  "Hotel.fc3bbcc481": {
+    "group": "Hotel",
+    "label": "feels considered.",
+    "default": "feels considered."
+  },
+  "Hotel.8f6aac1434": {
+    "group": "Hotel",
+    "label": "A good stay begins with the essentials: a room that is ready, information that is clear and people who are easy to reach.",
+    "default": " A good stay begins with the essentials: a room that is ready, information that is clear and people who are easy to reach. "
+  },
+  "Hotel.3304bdb8cf": {
+    "group": "Hotel",
+    "label": " The Grandelle brings room information, reservations and guest services together in one place, so everything you need for your stay is easy to find. ",
+    "default": " The Grandelle brings room information, reservations and guest services together in one place, so everything you need for your stay is easy to find. "
+  },
+  "Hotel.10143b39b3": {
+    "group": "Hotel",
+    "label": "From the first enquiry to the final departure, the aim is simple: make each part of the experience feel straightforward, personal and well looked after.",
+    "default": " From the first enquiry to the final departure, the aim is simple: make each part of the experience feel straightforward, personal and well looked after. "
+  },
+  "Hotel.3e09d64a21": {
+    "group": "Hotel",
+    "label": "Illustrative hotel exterior",
+    "default": "Illustrative hotel exterior"
+  },
+  "Hotel.04535aee24": {
+    "group": "Hotel",
+    "label": "The experience",
+    "default": "The experience"
+  },
+  "Hotel.04c1580181": {
+    "group": "Hotel",
+    "label": "Comfort, without complication",
+    "default": "Comfort, without complication"
+  },
+  "Hotel.f089645bd5": {
+    "group": "Hotel",
+    "label": "Well-presented spaces, useful information and responsive service should work together without getting in the way of the stay.",
+    "default": " Well-presented spaces, useful information and responsive service should work together without getting in the way of the stay. "
+  },
+  "Hotel.a13a37cbad": {
+    "group": "Hotel",
+    "label": "Room descriptions, nightly pricing, guest capacity and photography are all here to help you plan your stay. Choose your dates and we will check availability.",
+    "default": "Room descriptions, nightly pricing, guest capacity and photography are all here to help you plan your stay. Choose your dates and we will check availability."
+  },
+  "Hotel.85e0305790": {
+    "group": "Hotel",
+    "label": "Room and category details",
+    "default": "Room and category details"
+  },
+  "Hotel.48f4a285d2": {
+    "group": "Hotel",
+    "label": "Date-based availability checks",
+    "default": "Date-based availability checks"
+  },
+  "Hotel.bbce596243": {
+    "group": "Hotel",
+    "label": "Guest accounts and reservation history",
+    "default": "Guest accounts and reservation history"
+  },
+  "Hotel.6126a2288b": {
+    "group": "Hotel",
+    "label": "Services and offers",
+    "default": "Services and offers"
+  },
+  "Hotel.0bf35d7f35": {
+    "group": "Hotel",
+    "label": "A stay, in four moments",
+    "default": "A stay, in four moments"
+  },
+  "Hotel.81185db35f": {
+    "group": "Hotel",
+    "label": "From arrival to departure",
+    "default": "From arrival to departure"
+  },
+  "Hotel.107ddc9990": {
+    "group": "Hotel",
+    "label": "A clear journey for guests, supported by the hotel's operations team.",
+    "default": "A clear journey for guests, supported by the hotel's operations team."
+  },
+  "Hotel.b6589fc6ab": {
+    "group": "Hotel",
+    "label": "0",
+    "default": "0"
+  },
+  "Hotel.8e30f13218": {
+    "group": "Hotel",
+    "label": "What matters here",
+    "default": "What matters here"
+  },
+  "Hotel.244deee57a": {
+    "group": "Hotel",
+    "label": "The principles behind the stay",
+    "default": "The principles behind the stay"
+  },
+  "Hotel.bd39ff779e": {
+    "group": "Hotel",
+    "label": "A closer look",
+    "default": "A closer look"
+  },
+  "Hotel.3dd1955f9a": {
+    "group": "Hotel",
+    "label": "The house, unhurried",
+    "default": "The house, unhurried"
+  },
+  "Hotel.5ede89afa9": {
+    "group": "Hotel",
+    "label": "Full gallery",
+    "default": "Full gallery "
+  },
+  "Hotel.9c80dad2a6": {
+    "group": "Hotel",
+    "label": "Illustrative hotel interior",
+    "default": "Illustrative hotel interior"
+  },
+  "Hotel.81c762ce3b": {
+    "group": "Hotel",
+    "label": "Illustrative hotel seating area",
+    "default": "Illustrative hotel seating area"
+  },
+  "Hotel.f005a277a9": {
+    "group": "Hotel",
+    "label": "Illustrative landscaped garden",
+    "default": "Illustrative landscaped garden"
+  },
+  "Hotel.672e5e5244": {
+    "group": "Hotel",
+    "label": "Come and see",
+    "default": "Come and see"
+  },
+  "Hotel.e8c8571569": {
+    "group": "Hotel",
+    "label": "Find your room",
+    "default": "Find your room"
+  },
+  "Hotel.4ca6cb18b6": {
+    "group": "Hotel",
+    "label": "Browse the rooms available for your dates.",
+    "default": "Browse the rooms available for your dates."
+  },
+  "Hotel.5b2448a01a": {
+    "group": "Hotel",
+    "label": "Rooms & suites",
+    "default": "Rooms & suites "
+  },
+  "Legal.b7cb47e2ae": {
+    "group": "Legal",
+    "label": "The fine print",
+    "default": "The fine print"
+  },
+  "Legal.66755fb567": {
+    "group": "Legal",
+    "label": "Return to the house",
+    "default": " Return to the house"
+  },
+  "Location.0ff8a5d28b": {
+    "group": "Location",
+    "label": "Location & Directions",
+    "default": "Location & Directions"
+  },
+  "Location.8625ded25d": {
+    "group": "Location",
+    "label": "The Grandelle in Karachi — location, directions and arrival details for your stay.",
+    "default": "The Grandelle in Karachi — location, directions and arrival details for your stay."
+  },
+  "Location.d219c68101": {
+    "group": "Location",
+    "label": "Location",
+    "default": "Location"
+  },
+  "Location.7b9cee2926": {
+    "group": "Location",
+    "label": "Karachi,",
+    "default": "Karachi,"
+  },
+  "Location.2e980eb1c8": {
+    "group": "Location",
+    "label": "at your pace.",
+    "default": "at your pace."
+  },
+  "Location.751c24fa86": {
+    "group": "Location",
+    "label": "The Grandelle is in Karachi, with arrival details and directions shared by our reservations team before travel.",
+    "default": "The Grandelle is in Karachi, with arrival details and directions shared by our reservations team before travel."
+  },
+  "Location.16038dabc7": {
+    "group": "Location",
+    "label": "Arrival details",
+    "default": "Arrival details"
+  },
+  "Location.0c365d82be": {
+    "group": "Location",
+    "label": "Arrival assistance",
+    "default": "Arrival assistance"
+  },
+  "Location.86c8d1b734": {
+    "group": "Location",
+    "label": "The address",
+    "default": "The address"
+  },
+  "Location.07e201c61e": {
+    "group": "Location",
+    "label": "Plan your arrival",
+    "default": "Plan your arrival"
+  },
+  "Location.3d03be0542": {
+    "group": "Location",
+    "label": "For an accurate pin and driving directions, please contact our reservations team.",
+    "default": "For an accurate pin and driving directions, please contact our reservations team."
+  },
+  "Location.5bdfa33974": {
+    "group": "Location",
+    "label": "Request directions",
+    "default": " Request directions "
+  },
+  "Location.89beaed96c": {
+    "group": "Location",
+    "label": "Enquire about a stay",
+    "default": " Enquire about a stay "
+  },
+  "Location.a3af9b00fe": {
+    "group": "Location",
+    "label": "Arrival & departure",
+    "default": "Arrival & departure"
+  },
+  "Location.07c81e590b": {
+    "group": "Location",
+    "label": "Check-in and check-out times are confirmed with each reservation.",
+    "default": "Check-in and check-out times are confirmed with each reservation."
+  },
+  "Location.062c72f331": {
+    "group": "Location",
+    "label": "An inviting hotel arrival setting",
+    "default": "An inviting hotel arrival setting"
+  },
+  "Location.e5f8622d36": {
+    "group": "Location",
+    "label": "The Grandelle",
+    "default": "The Grandelle"
+  },
+  "Location.a65fb5c6dc": {
+    "group": "Location",
+    "label": "A smooth arrival",
+    "default": "A smooth arrival"
+  },
+  "Location.34286db5ae": {
+    "group": "Location",
+    "label": "Travel arrangements",
+    "default": "Travel arrangements"
+  },
+  "Location.4719a64e73": {
+    "group": "Location",
+    "label": "Share your arrival details with our team so we can help with transport, timings and access.",
+    "default": "Share your arrival details with our team so we can help with transport, timings and access."
+  },
+  "Location.9ba9bd7dbb": {
+    "group": "Location",
+    "label": "Need help getting here?",
+    "default": "Need help getting here?"
+  },
+  "Location.064ca405cc": {
+    "group": "Location",
+    "label": "Speak to reservations",
+    "default": "Speak to reservations"
+  },
+  "Location.816a115ae7": {
+    "group": "Location",
+    "label": "Ask our team about the address and any transfer arrangements for your visit.",
+    "default": "Ask our team about the address and any transfer arrangements for your visit."
+  },
+  "Location.01fce27b75": {
+    "group": "Location",
+    "label": "Contact reservations",
+    "default": " Contact reservations "
+  },
+  "Packages.214656dd43": {
+    "group": "Packages",
+    "label": "Hotel Packages & Seasonal Offers",
+    "default": "Hotel Packages & Seasonal Offers"
+  },
+  "Packages.39fbff4141": {
+    "group": "Packages",
+    "label": "Explore current stay packages and seasonal offers at The Grandelle.",
+    "default": "Explore current stay packages and seasonal offers at The Grandelle."
+  },
+  "Packages.4ac40ec742": {
+    "group": "Packages",
+    "label": "Stay, thoughtfully arranged",
+    "default": "Stay, thoughtfully arranged"
+  },
+  "Packages.c563b47bf9": {
+    "group": "Packages",
+    "label": "A little more",
+    "default": "A little more"
+  },
+  "Packages.b4800cb124": {
+    "group": "Packages",
+    "label": "to your stay.",
+    "default": "to your stay."
+  },
+  "Packages.88a40a6bea": {
+    "group": "Packages",
+    "label": "Explore the packages available at The Grandelle, with prices, inclusions and offer dates for your stay.",
+    "default": "Explore the packages available at The Grandelle, with prices, inclusions and offer dates for your stay."
+  },
+  "Packages.1bf6e6464d": {
+    "group": "Packages",
+    "label": "Current offers",
+    "default": "Current offers"
+  },
+  "Packages.0df6692034": {
+    "group": "Packages",
+    "label": "Seasonal offers",
+    "default": "Seasonal offers"
+  },
+  "Packages.938aa57e4e": {
+    "group": "Packages",
+    "label": "Subject to availability",
+    "default": "Subject to availability"
+  },
+  "Packages.70350ee6fc": {
+    "group": "Packages",
+    "label": "The current collection",
+    "default": "The current collection"
+  },
+  "Packages.9980e5deba": {
+    "group": "Packages",
+    "label": "Packages & offers",
+    "default": "Packages & offers"
+  },
+  "Packages.f4b1604b71": {
+    "group": "Packages",
+    "label": "Each offer is subject to its terms and room availability. Contact reservations to confirm the details for your dates.",
+    "default": "Each offer is subject to its terms and room availability. Contact reservations to confirm the details for your dates."
+  },
+  "Packages.14de628854": {
+    "group": "Packages",
+    "label": "A note from reservations",
+    "default": "A note from reservations"
+  },
+  "Packages.979d16a6ab": {
+    "group": "Packages",
+    "label": "No offers at the moment.",
+    "default": "No offers at the moment."
+  },
+  "Packages.41ae8c59f6": {
+    "group": "Packages",
+    "label": "Our current room rates remain available through the booking enquiry. Please check back for future seasonal packages.",
+    "default": "Our current room rates remain available through the booking enquiry. Please check back for future seasonal packages."
+  },
+  "Packages.c0bf779685": {
+    "group": "Packages",
+    "label": "Enquire about a stay",
+    "default": "Enquire about a stay "
+  },
+  "Packages.e5f8622d36": {
+    "group": "Packages",
+    "label": "The Grandelle",
+    "default": "The Grandelle"
+  },
+  "Packages.9be891c69e": {
+    "group": "Packages",
+    "label": "% saving",
+    "default": "% saving"
+  },
+  "Packages.d3dacf895c": {
+    "group": "Packages",
+    "label": "·",
+    "default": " · "
+  },
+  "Packages.1d3e618736": {
+    "group": "Packages",
+    "label": "% off",
+    "default": "% off"
+  },
+  "Packages.43187a11e2": {
+    "group": "Packages",
+    "label": "Valid",
+    "default": "Valid "
+  },
+  "Packages.01d5a15f02": {
+    "group": "Packages",
+    "label": "Terms & conditions",
+    "default": "Terms & conditions"
+  },
+  "Packages.5b6920005d": {
+    "group": "Packages",
+    "label": "Enquire about this package",
+    "default": "Enquire about this package "
+  },
+  "RoomDetails.f6872c9f56": {
+    "group": "RoomDetails",
+    "label": "Room not found",
+    "default": "Room not found"
+  },
+  "RoomDetails.475c848673": {
+    "group": "RoomDetails",
+    "label": "Not found",
+    "default": "Not found"
+  },
+  "RoomDetails.9c70b062ba": {
+    "group": "RoomDetails",
+    "label": "This room is no longer on the list.",
+    "default": "This room is no longer on the list."
+  },
+  "RoomDetails.09e9e5b55f": {
+    "group": "RoomDetails",
+    "label": "This room may have been archived or removed from the public inventory.",
+    "default": "This room may have been archived or removed from the public inventory."
+  },
+  "RoomDetails.194dd5209d": {
+    "group": "RoomDetails",
+    "label": "All rooms",
+    "default": " All rooms "
+  },
+  "RoomDetails.022b529362": {
+    "group": "RoomDetails",
+    "label": "Rooms & suites",
+    "default": " Rooms & suites "
+  },
+  "RoomDetails.3f66052a10": {
+    "group": "RoomDetails",
+    "label": "From",
+    "default": "From"
+  },
+  "RoomDetails.3777d40e73": {
+    "group": "RoomDetails",
+    "label": "per room, per night",
+    "default": "per room, per night"
+  },
+  "RoomDetails.69bd4ef9fb": {
+    "group": "RoomDetails",
+    "label": "View",
+    "default": "View"
+  },
+  "RoomDetails.290bbf4ca9": {
+    "group": "RoomDetails",
+    "label": "Photography for this room is coming soon.",
+    "default": "Photography for this room is coming soon."
+  },
+  "RoomDetails.b42a0c425b": {
+    "group": "RoomDetails",
+    "label": "The room",
+    "default": "The room"
+  },
+  "RoomDetails.4ac5c52eca": {
+    "group": "RoomDetails",
+    "label": "Contact the reservations team for details about check-in, housekeeping and any additional services attached to this room.",
+    "default": " Contact the reservations team for details about check-in, housekeeping and any additional services attached to this room. "
+  },
+  "RoomDetails.17b61d7b62": {
+    "group": "RoomDetails",
+    "label": "Sleeps",
+    "default": "Sleeps "
+  },
+  "RoomDetails.296e8a821d": {
+    "group": "RoomDetails",
+    "label": "Maximum guests",
+    "default": "Maximum guests"
+  },
+  "RoomDetails.bb2a1f0787": {
+    "group": "RoomDetails",
+    "label": "Location in the hotel",
+    "default": "Location in the hotel"
+  },
+  "RoomDetails.febd5d002e": {
+    "group": "RoomDetails",
+    "label": "Room number",
+    "default": "Room number"
+  },
+  "RoomDetails.60836c803b": {
+    "group": "RoomDetails",
+    "label": "In this room",
+    "default": "In this room"
+  },
+  "RoomDetails.1e07395eb0": {
+    "group": "RoomDetails",
+    "label": "Reserve this room",
+    "default": "Reserve this room"
+  },
+  "RoomDetails.5df9bc59a2": {
+    "group": "RoomDetails",
+    "label": "/ night",
+    "default": "/ night"
+  },
+  "RoomDetails.cb1cdf08f6": {
+    "group": "RoomDetails",
+    "label": "Live inventory checked for your dates",
+    "default": "Live inventory checked for your dates"
+  },
+  "RoomDetails.807979c749": {
+    "group": "RoomDetails",
+    "label": "Nightly rate set by the hotel",
+    "default": "Nightly rate set by the hotel"
+  },
+  "RoomDetails.06eb6ab616": {
+    "group": "RoomDetails",
+    "label": "Reservation terms confirmed before payment",
+    "default": "Reservation terms confirmed before payment"
+  },
+  "RoomDetails.5c2cafeabd": {
+    "group": "RoomDetails",
+    "label": "Check dates",
+    "default": " Check dates "
+  },
+  "RoomDetails.0f61875e87": {
+    "group": "RoomDetails",
+    "label": "Or call",
+    "default": "Or call "
+  },
+  "RoomDetails.e24c79cffd": {
+    "group": "RoomDetails",
+    "label": "Payment options are shown during booking. Card payments are completed at reception, and bank details appear when bank transfer is available.",
+    "default": "Payment options are shown during booking. Card payments are completed at reception, and bank details appear when bank transfer is available."
+  },
+  "RoomDetails.cc1ac522da": {
+    "group": "RoomDetails",
+    "label": "Other rooms",
+    "default": "Other rooms"
+  },
+  "RoomDetails.30c4ab0d16": {
+    "group": "RoomDetails",
+    "label": "You might also like",
+    "default": "You might also like"
+  },
+  "RoomDetails.993e63e3c4": {
+    "group": "RoomDetails",
+    "label": "All rooms",
+    "default": "All rooms "
+  },
+  "Rooms.b1917e2580": {
+    "group": "Rooms",
+    "label": "Rooms & Suites",
+    "default": "Rooms & Suites"
+  },
+  "Rooms.5961ee16c1": {
+    "group": "Rooms",
+    "label": "Explore rooms and suites at The Grandelle, with room descriptions, nightly rates and guest capacity for your stay.",
+    "default": "Explore rooms and suites at The Grandelle, with room descriptions, nightly rates and guest capacity for your stay."
+  },
+  "Rooms.b2ca1cb457": {
+    "group": "Rooms",
+    "label": "Accommodation",
+    "default": "Accommodation"
+  },
+  "Rooms.11b3e6e8db": {
+    "group": "Rooms",
+    "label": "Rooms that feel",
+    "default": "Rooms that feel"
+  },
+  "Rooms.951d127071": {
+    "group": "Rooms",
+    "label": "lived in, beautifully.",
+    "default": "lived in, beautifully."
+  },
+  "Rooms.b26563d5ef": {
+    "group": "Rooms",
+    "label": "Explore the rooms available at The Grandelle. Each listing shows the category, guest capacity and nightly rate for your dates.",
+    "default": "Explore the rooms available at The Grandelle. Each listing shows the category, guest capacity and nightly rate for your dates."
+  },
+  "Rooms.02f9f4e0a2": {
+    "group": "Rooms",
+    "label": "Room availability",
+    "default": "Room availability"
+  },
+  "Rooms.cbbe63b471": {
+    "group": "Rooms",
+    "label": "Nightly rates",
+    "default": "Nightly rates"
+  },
+  "Rooms.cb227d7bae": {
+    "group": "Rooms",
+    "label": "Choose your room",
+    "default": "Choose your room"
+  },
+  "Rooms.d37b552fcc": {
+    "group": "Rooms",
+    "label": "The rooms in residence",
+    "default": "The rooms in residence"
+  },
+  "Rooms.6629047ede": {
+    "group": "Rooms",
+    "label": "Every room is presented with its description, capacity and nightly rate. Availability is checked against the dates you choose.",
+    "default": "Every room is presented with its description, capacity and nightly rate. Availability is checked against the dates you choose."
+  },
+  "Rooms.d5b984acab": {
+    "group": "Rooms",
+    "label": "No rooms listed",
+    "default": "No rooms listed"
+  },
+  "Rooms.3097b15317": {
+    "group": "Rooms",
+    "label": "Our live room inventory is currently empty.",
+    "default": "Our live room inventory is currently empty."
+  },
+  "Rooms.212dfd69b8": {
+    "group": "Rooms",
+    "label": "Please contact the hotel through the enquiry form. The website will not display sample rooms as bookable inventory.",
+    "default": "Please contact the hotel through the enquiry form. The website will not display sample rooms as bookable inventory."
+  },
+  "Rooms.0145218444": {
+    "group": "Rooms",
+    "label": "Contact reservations",
+    "default": "Contact reservations "
+  },
+  "Rooms.830153e2db": {
+    "group": "Rooms",
+    "label": "Live room inventory could not be reached. No sample inventory is displayed, so please contact reservations before making travel plans.",
+    "default": " Live room inventory could not be reached. No sample inventory is displayed, so please contact reservations before making travel plans. "
+  },
+  "Rooms.558e1a3b42": {
+    "group": "Rooms",
+    "label": "Before you arrive",
+    "default": "Before you arrive"
+  },
+  "Rooms.c8e7389c16": {
+    "group": "Rooms",
+    "label": "A few house notes",
+    "default": "A few house notes"
+  },
+  "Rooms.b6589fc6ab": {
+    "group": "Rooms",
+    "label": "0",
+    "default": "0"
+  },
+  "Rooms.47b8f684a9": {
+    "group": "Rooms",
+    "label": "Not sure which room?",
+    "default": "Not sure which room?"
+  },
+  "Rooms.5b2feb86a6": {
+    "group": "Rooms",
+    "label": "Tell us how you",
+    "default": "Tell us how you"
+  },
+  "Rooms.3d7e9d2778": {
+    "group": "Rooms",
+    "label": "like to stay.",
+    "default": "like to stay."
+  },
+  "Rooms.47d2052d9f": {
+    "group": "Rooms",
+    "label": "A quiet corner, a bath, a bed that faces the garden — write to us and we will suggest the room that suits.",
+    "default": " A quiet corner, a bath, a bed that faces the garden — write to us and we will suggest the room that suits. "
+  },
+  "Rooms.157560b17f": {
+    "group": "Rooms",
+    "label": "Check availability",
+    "default": " Check availability "
+  },
+  "Rooms.060bae67f3": {
+    "group": "Rooms",
+    "label": "Ask a question",
+    "default": " Ask a question "
+  },
+  "Spa.3ac645f1d4": {
+    "group": "Spa",
+    "label": "Wellness",
+    "default": "Wellness"
+  },
+  "Spa.468a1a5de0": {
+    "group": "Spa",
+    "label": "View wellness and spa services currently published by The Grandelle.",
+    "default": "View wellness and spa services currently published by The Grandelle."
+  },
+  "Spa.fb24ef6c8a": {
+    "group": "Spa",
+    "label": "Make room",
+    "default": "Make room"
+  },
+  "Spa.559639d2b4": {
+    "group": "Spa",
+    "label": "to unwind.",
+    "default": "to unwind."
+  },
+  "Spa.28fd7df451": {
+    "group": "Spa",
+    "label": "Explore the wellness services available at The Grandelle, from quiet rituals to dedicated treatments.",
+    "default": "Explore the wellness services available at The Grandelle, from quiet rituals to dedicated treatments."
+  },
+  "Spa.1fce066f39": {
+    "group": "Spa",
+    "label": "Wellness catalogue",
+    "default": "Wellness catalogue"
+  },
+  "Spa.cfcc6d321e": {
+    "group": "Spa",
+    "label": "Current listings",
+    "default": "Current listings"
+  },
+  "Spa.f41cedeb6b": {
+    "group": "Spa",
+    "label": "Enquiry-based booking",
+    "default": "Enquiry-based booking"
+  },
+  "Spa.46b5fe5270": {
+    "group": "Spa",
+    "label": "A considered pause",
+    "default": "A considered pause"
+  },
+  "Spa.2040eecb35": {
+    "group": "Spa",
+    "label": "Time for",
+    "default": "Time for"
+  },
+  "Spa.17ddec5322": {
+    "group": "Spa",
+    "label": "yourself.",
+    "default": "yourself."
+  },
+  "Spa.a5e54c92a9": {
+    "group": "Spa",
+    "label": "A restful stay can take many forms, from a quiet moment to a dedicated treatment.",
+    "default": "A restful stay can take many forms, from a quiet moment to a dedicated treatment."
+  },
+  "Spa.a3e9db5a02": {
+    "group": "Spa",
+    "label": "Contact the team to plan a treatment and confirm appointment times before you arrive.",
+    "default": "Contact the team to plan a treatment and confirm appointment times before you arrive."
+  },
+  "Spa.8a2f85cd20": {
+    "group": "Spa",
+    "label": "Contact the hotel",
+    "default": "Contact the hotel "
+  },
+  "Spa.49bcdca3d6": {
+    "group": "Spa",
+    "label": "Current services",
+    "default": "Current services"
+  },
+  "Spa.f1a1180599": {
+    "group": "Spa",
+    "label": "Wellness & spa",
+    "default": "Wellness & spa"
+  },
+  "Spa.53581885e5": {
+    "group": "Spa",
+    "label": "A considered collection of treatments and facilities for your stay.",
+    "default": "A considered collection of treatments and facilities for your stay."
+  },
+  "Spa.28e3530b1b": {
+    "group": "Spa",
+    "label": "No wellness services listed",
+    "default": "No wellness services listed"
+  },
+  "Spa.74d25e7802": {
+    "group": "Spa",
+    "label": "Please contact us for current treatments and availability.",
+    "default": "Please contact us for current treatments and availability."
+  },
+  "Spa.69e36b0078": {
+    "group": "Spa",
+    "label": "A calm wellness interior, used as illustrative imagery",
+    "default": "A calm wellness interior, used as illustrative imagery"
+  },
+  "Spa.8587d60caf": {
+    "group": "Spa",
+    "label": "Wellness-inspired details, used as illustrative imagery",
+    "default": "Wellness-inspired details, used as illustrative imagery"
+  },
+  "Spa.ee79c420a6": {
+    "group": "Spa",
+    "label": "Plan your visit",
+    "default": "Plan your visit"
+  },
+  "Spa.758b8188e1": {
+    "group": "Spa",
+    "label": "Details before arrival.",
+    "default": "Details before arrival."
+  },
+  "Spa.250a68a5ca": {
+    "group": "Spa",
+    "label": "Reserve your treatment before arrival and the team will confirm the details.",
+    "default": "Reserve your treatment before arrival and the team will confirm the details."
+  },
+  "RoomCard.d4e0a755ff": {
+    "group": "RoomCard",
+    "label": "Room photography coming soon",
+    "default": "Room photography coming soon"
+  },
+  "RoomCard.5df9bc59a2": {
+    "group": "RoomCard",
+    "label": "/ night",
+    "default": "/ night"
+  },
+  "RoomCard.ac97edb915": {
+    "group": "RoomCard",
+    "label": "Sleeps",
+    "default": " Sleeps "
+  },
+  "RoomCard.fc50c662c3": {
+    "group": "RoomCard",
+    "label": "Room",
+    "default": "Room "
+  },
+  "RoomCard.1f4dc238fc": {
+    "group": "RoomCard",
+    "label": "The room",
+    "default": " The room "
+  },
+  "RoomCard.187579e3a7": {
+    "group": "RoomCard",
+    "label": "Reserve",
+    "default": "Reserve"
+  },
+  "ServiceCatalogue.0504a36777": {
+    "group": "ServiceCatalogue",
+    "label": "Loading available services…",
+    "default": "Loading available services…"
+  },
+  "ServiceCatalogue.ae31ad5d6f": {
+    "group": "ServiceCatalogue",
+    "label": "Featured",
+    "default": "Featured"
+  },
+  "ServiceCatalogue.4df459f25a": {
+    "group": "ServiceCatalogue",
+    "label": "Enquire",
+    "default": " Enquire "
+  },
+  "SiteFooter.a36a6718f5": {
+    "group": "SiteFooter",
+    "label": "G",
+    "default": "G"
+  },
+  "SiteFooter.9c7d47a555": {
+    "group": "SiteFooter",
+    "label": "GRANDELLE",
+    "default": "GRANDELLE"
+  },
+  "SiteFooter.d18285e095": {
+    "group": "SiteFooter",
+    "label": "HOTEL & GUEST EXPERIENCE",
+    "default": "HOTEL & GUEST EXPERIENCE"
+  },
+  "SiteFooter.f9ecd285e0": {
+    "group": "SiteFooter",
+    "label": "Thoughtful spaces, attentive service and an easy place to settle in.",
+    "default": " Thoughtful spaces, attentive service and an easy place to settle in. "
+  },
+  "SiteFooter.e341adfd48": {
+    "group": "SiteFooter",
+    "label": "Write to us",
+    "default": " Write to us"
+  },
+  "SiteFooter.b965ae66fc": {
+    "group": "SiteFooter",
+    "label": "Explore",
+    "default": "Explore"
+  },
+  "SiteFooter.7c9a8664b1": {
+    "group": "SiteFooter",
+    "label": "Visit",
+    "default": "Visit"
+  },
+  "SiteFooter.89f2c365e6": {
+    "group": "SiteFooter",
+    "label": "Contact the reservations team",
+    "default": "Contact the reservations team"
+  },
+  "SiteFooter.a5db5b3a97": {
+    "group": "SiteFooter",
+    "label": "The house is open",
+    "default": "The house is open"
+  },
+  "SiteFooter.fa3b5ed511": {
+    "group": "SiteFooter",
+    "label": "Arrival and departure times are confirmed by the reservations team with each stay.",
+    "default": " Arrival and departure times are confirmed by the reservations team with each stay. "
+  },
+  "SiteFooter.89beaed96c": {
+    "group": "SiteFooter",
+    "label": "Enquire about a stay",
+    "default": " Enquire about a stay "
+  },
+  "SiteFooter.5ccf941606": {
+    "group": "SiteFooter",
+    "label": "Private events & press",
+    "default": " Private events & press "
+  },
+  "SiteFooter.4ac3285f3a": {
+    "group": "SiteFooter",
+    "label": "©",
+    "default": "© "
+  },
+  "SiteFooter.94bc5483a6": {
+    "group": "SiteFooter",
+    "label": "The Grandelle. All rights reserved.",
+    "default": " The Grandelle. All rights reserved."
+  },
+  "SiteFooter.3c78896e6b": {
+    "group": "SiteFooter",
+    "label": "Karachi, Pakistan",
+    "default": "Karachi, Pakistan"
+  },
+  "SiteFooter.cf01481f62": {
+    "group": "SiteFooter",
+    "label": "Privacy",
+    "default": "Privacy"
+  },
+  "SiteFooter.a55a275aa6": {
+    "group": "SiteFooter",
+    "label": "Terms",
+    "default": "Terms"
+  },
+  "SiteFooter.b37456c453": {
+    "group": "SiteFooter",
+    "label": "Contact",
+    "default": "Contact"
+  },
+  "VisitBand.0dfbe05485": {
+    "group": "VisitBand",
+    "label": "Hotel architecture and exterior, illustrative imagery",
+    "default": "Hotel architecture and exterior, illustrative imagery"
+  },
+  "VisitBand.e6c8f0dc1e": {
+    "group": "VisitBand",
+    "label": "Finding The Grandelle",
+    "default": "Finding The Grandelle"
+  },
+  "VisitBand.6315306eef": {
+    "group": "VisitBand",
+    "label": "Find us in Karachi, with directions and arrival details available through our location page or the hotel team.",
+    "default": "Find us in Karachi, with directions and arrival details available through our location page or the hotel team."
+  },
+  "VisitBand.29a60ca950": {
+    "group": "VisitBand",
+    "label": "Location & arrival information",
+    "default": "Location & arrival information "
+  },
+  "hero.scene.arrival": {
+    "group": "Hero",
+    "label": "The art of arrival",
+    "default": "The art of arrival"
+  },
+  "hero.scene.grounds": {
+    "group": "Hero",
+    "label": "A slower rhythm",
+    "default": "A slower rhythm"
+  },
+  "hero.scene.dining": {
+    "group": "Hero",
+    "label": "Gather around the table",
+    "default": "Gather around the table"
+  },
+  "hero.meta": {
+    "group": "Hero",
+    "label": "A more considered stay",
+    "default": "A more considered stay"
+  },
+  "hero.eyebrow": {
+    "group": "Hero",
+    "label": "Space to simply be",
+    "default": "Space to simply be"
+  },
+  "hero.title": {
+    "group": "Hero",
+    "label": "The luxury of",
+    "default": "The luxury of"
+  },
+  "hero.titleItalic": {
+    "group": "Hero",
+    "label": "feeling at home.",
+    "default": "feeling at home."
+  },
+  "hero.intro": {
+    "group": "Hero",
+    "label": "Warm spaces. Unhurried moments. A quiet kind of grandeur, made personal.",
+    "default": "Warm spaces. Unhurried moments. A quiet kind of grandeur, made personal."
+  },
+  "hero.discover": {
+    "group": "Hero",
+    "label": "Discover the house",
+    "default": "Discover the house"
+  },
+  "hero.scroll": {
+    "group": "Hero",
+    "label": "Scroll to discover",
+    "default": "Scroll to discover"
+  },
+  "hero.arrival": {
+    "group": "Hero",
+    "label": "Arrival",
+    "default": "Arrival"
+  },
+  "hero.departure": {
+    "group": "Hero",
+    "label": "Departure",
+    "default": "Departure"
+  },
+  "hero.guests": {
+    "group": "Hero",
+    "label": "Guests",
+    "default": "Guests"
+  },
+  "hero.availability": {
+    "group": "Hero",
+    "label": "Find your stay",
+    "default": "Find your stay"
+  },
+  "Legal.cf01481f62": {
+    "group": "Legal",
+    "label": "Privacy",
+    "default": "Privacy"
+  },
+  "Legal.e0eec59d53": {
+    "group": "Legal",
+    "label": "Information about the personal data submitted through The Grandelle website and how it is used to respond to enquiries and manage guest accounts.",
+    "default": "Information about the personal data submitted through The Grandelle website and how it is used to respond to enquiries and manage guest accounts."
+  },
+  "Legal.cb0ecd0ca5": {
+    "group": "Legal",
+    "label": "Last updated · November 2026",
+    "default": "Last updated · November 2026"
+  },
+  "Legal.cd83307e09": {
+    "group": "Legal",
+    "label": "Information collected",
+    "default": "Information collected"
+  },
+  "Legal.ab5ee2eb70": {
+    "group": "Legal",
+    "label": "The website may collect information that you submit directly, including your name, email address, account details, reservation dates, guest numbers, service requests and messages.",
+    "default": "The website may collect information that you submit directly, including your name, email address, account details, reservation dates, guest numbers, service requests and messages."
+  },
+  "Legal.78c2e091bf": {
+    "group": "Legal",
+    "label": "The website and its hosting or security services may also process technical information needed to operate, protect and troubleshoot the platform. The exact logs and retention periods depend on the production hosting configuration.",
+    "default": "The website and its hosting or security services may also process technical information needed to operate, protect and troubleshoot the platform. The exact logs and retention periods depend on the production hosting configuration."
+  },
+  "Legal.ee6c3d6fa1": {
+    "group": "Legal",
+    "label": "How information is used",
+    "default": "How information is used"
+  },
+  "Legal.529ca6ac53": {
+    "group": "Legal",
+    "label": "Information submitted through the website is used to create and manage accounts, process reservation requests, respond to enquiries, coordinate guest services and maintain hotel operations.",
+    "default": "Information submitted through the website is used to create and manage accounts, process reservation requests, respond to enquiries, coordinate guest services and maintain hotel operations."
+  },
+  "Legal.053f0bf2bd": {
+    "group": "Legal",
+    "label": "Access to guest and reservation information should be limited to authorised personnel whose roles require it. Before launch, the hotel operator must review staff access, retention periods, backups, analytics and all third-party processors used by the deployed system.",
+    "default": "Access to guest and reservation information should be limited to authorised personnel whose roles require it. Before launch, the hotel operator must review staff access, retention periods, backups, analytics and all third-party processors used by the deployed system."
+  },
+  "Legal.851b63c076": {
+    "group": "Legal",
+    "label": "Payments and third parties",
+    "default": "Payments and third parties"
+  },
+  "Legal.98bd7026b4": {
+    "group": "Legal",
+    "label": "Never send full card numbers, security codes or account passwords through this website. The hotel will confirm the payment instructions with you after reviewing your reservation.",
+    "default": "Never send full card numbers, security codes or account passwords through this website. The hotel will confirm the payment instructions with you after reviewing your reservation."
+  },
+  "Legal.4e28da8e52": {
+    "group": "Legal",
+    "label": "The deployed website may use hosting, database, email and media-storage providers. The hotel operator is responsible for identifying those providers in its final privacy notice and ensuring that appropriate agreements and safeguards are in place.",
+    "default": "The deployed website may use hosting, database, email and media-storage providers. The hotel operator is responsible for identifying those providers in its final privacy notice and ensuring that appropriate agreements and safeguards are in place."
+  },
+  "Legal.9b164ce190": {
+    "group": "Legal",
+    "label": "Your choices",
+    "default": "Your choices"
+  },
+  "Legal.c994e6325a": {
+    "group": "Legal",
+    "label": "You may contact the hotel to request access to, correction of or deletion of personal information, subject to applicable legal and operational record-keeping requirements. The deployed operator should provide a monitored contact channel for these requests.",
+    "default": "You may contact the hotel to request access to, correction of or deletion of personal information, subject to applicable legal and operational record-keeping requirements. The deployed operator should provide a monitored contact channel for these requests."
+  },
+  "Legal.b37456c453": {
+    "group": "Legal",
+    "label": "Contact",
+    "default": "Contact"
+  },
+  "Legal.c07db23e43": {
+    "group": "Legal",
+    "label": "Use the website contact form to submit a privacy-related request. The hotel operator should configure and monitor the destination inbox and publish any additional contact details required by applicable law.",
+    "default": "Use the website contact form to submit a privacy-related request. The hotel operator should configure and monitor the destination inbox and publish any additional contact details required by applicable law."
+  },
+  "Legal.a55a275aa6": {
+    "group": "Legal",
+    "label": "Terms",
+    "default": "Terms"
+  },
+  "Legal.c5d7f73d4f": {
+    "group": "Legal",
+    "label": "Important information about website enquiries, reservations, payment arrangements and the use of The Grandelle booking platform.",
+    "default": "Important information about website enquiries, reservations, payment arrangements and the use of The Grandelle booking platform."
+  },
+  "Legal.4fac9ff383": {
+    "group": "Legal",
+    "label": "Enquiries and reservations",
+    "default": "Enquiries and reservations"
+  },
+  "Legal.b065efd0bf": {
+    "group": "Legal",
+    "label": "A public stay enquiry is a request for information and does not by itself confirm a reservation. Availability, rates, room assignment and applicable conditions must be confirmed by the hotel.",
+    "default": "A public stay enquiry is a request for information and does not by itself confirm a reservation. Availability, rates, room assignment and applicable conditions must be confirmed by the hotel."
+  },
+  "Legal.66770fec1e": {
+    "group": "Legal",
+    "label": "Signed-in guests may submit a reservation through the booking system. The reservation record and its current status are shown in the guest account. A reservation remains subject to the hotel's confirmation and the terms communicated for that stay.",
+    "default": "Signed-in guests may submit a reservation through the booking system. The reservation record and its current status are shown in the guest account. A reservation remains subject to the hotel's confirmation and the terms communicated for that stay."
+  },
+  "Legal.dfecc7cc62": {
+    "group": "Legal",
+    "label": "Rates and availability",
+    "default": "Rates and availability"
+  },
+  "Legal.2d7636a08b": {
+    "group": "Legal",
+    "label": "Room details, prices, capacity and availability are loaded from the hotel inventory system and may change. The hotel should confirm the final room, dates, occupancy, applicable taxes, fees and total amount before accepting payment.",
+    "default": "Room details, prices, capacity and availability are loaded from the hotel inventory system and may change. The hotel should confirm the final room, dates, occupancy, applicable taxes, fees and total amount before accepting payment."
+  },
+  "Legal.b41a92bed0": {
+    "group": "Legal",
+    "label": "Payment",
+    "default": "Payment"
+  },
+  "Legal.f5f5b64993": {
+    "group": "Legal",
+    "label": "Card payments are accepted at reception. Available payment methods and any bank-transfer instructions are shown during booking. Never share full card numbers or security codes through website messages.",
+    "default": "Card payments are accepted at reception. Available payment methods and any bank-transfer instructions are shown during booking. Never share full card numbers or security codes through website messages."
+  },
+  "Legal.53a9cf7d65": {
+    "group": "Legal",
+    "label": "Changes and cancellation",
+    "default": "Changes and cancellation"
+  },
+  "Legal.5a702356e6": {
+    "group": "Legal",
+    "label": "Modification and cancellation eligibility depends on the reservation status, payment records and the conditions communicated for the booking. The specific cancellation deadline, fees, refund method and no-show terms must be confirmed with the hotel and recorded in the reservation confirmation.",
+    "default": "Modification and cancellation eligibility depends on the reservation status, payment records and the conditions communicated for the booking. The specific cancellation deadline, fees, refund method and no-show terms must be confirmed with the hotel and recorded in the reservation confirmation."
+  },
+  "Legal.97fc9749ba": {
+    "group": "Legal",
+    "label": "Hotel services and content",
+    "default": "Hotel services and content"
+  },
+  "Legal.03e61b749c": {
+    "group": "Legal",
+    "label": "Dining, wellness, activities, facilities and packages are displayed when published by the hotel team. Listings may change and remain subject to availability and confirmation. Images used in general overview sections may be illustrative and should not be treated as a guarantee of a particular room, view or facility.",
+    "default": "Dining, wellness, activities, facilities and packages are displayed when published by the hotel team. Listings may change and remain subject to availability and confirmation. Images used in general overview sections may be illustrative and should not be treated as a guarantee of a particular room, view or facility."
+  },
+  "Legal.650cf266a2": {
+    "group": "Legal",
+    "label": "For questions about a reservation or these terms, use the website contact form and include your reservation reference where applicable.",
+    "default": "For questions about a reservation or these terms, use the website contact form and include your reservation reference where applicable."
+  },
+  "Hotel.07b289db76": {
+    "group": "Hotel",
+    "label": "Personal hospitality",
+    "default": "Personal hospitality"
+  },
+  "Hotel.a737a48a45": {
+    "group": "Hotel",
+    "label": "A welcoming team, thoughtful details and clear communication at every stage of a stay.",
+    "default": "A welcoming team, thoughtful details and clear communication at every stage of a stay."
+  },
+  "Hotel.01ab3fdf3f": {
+    "group": "Hotel",
+    "label": "Room to unwind",
+    "default": "Room to unwind"
+  },
+  "Hotel.b3f68ba694": {
+    "group": "Hotel",
+    "label": "Spaces and experiences designed to make time away feel calm, comfortable and restorative.",
+    "default": "Spaces and experiences designed to make time away feel calm, comfortable and restorative."
+  },
+  "Hotel.538555676e": {
+    "group": "Hotel",
+    "label": "Care in the details",
+    "default": "Care in the details"
+  },
+  "Hotel.d4990a65f2": {
+    "group": "Hotel",
+    "label": "Guest requests, room readiness and service expectations are handled with attention and care.",
+    "default": "Guest requests, room readiness and service expectations are handled with attention and care."
+  },
+  "Hotel.2958199937": {
+    "group": "Hotel",
+    "label": "Rooted in Karachi",
+    "default": "Rooted in Karachi"
+  },
+  "Hotel.a0c4e59067": {
+    "group": "Hotel",
+    "label": "A hotel experience shaped by its city, its guests and the people who look after the property.",
+    "default": "A hotel experience shaped by its city, its guests and the people who look after the property."
+  },
+  "Hotel.ddfe163345": {
+    "group": "Hotel",
+    "label": "01",
+    "default": "01"
+  },
+  "Hotel.342a85758a": {
+    "group": "Hotel",
+    "label": "Arrive",
+    "default": "Arrive"
+  },
+  "Hotel.a9b129267d": {
+    "group": "Hotel",
+    "label": "Get the information you need before travelling, from directions to check-in arrangements.",
+    "default": "Get the information you need before travelling, from directions to check-in arrangements."
+  },
+  "Hotel.bcac9d1d8e": {
+    "group": "Hotel",
+    "label": "02",
+    "default": "02"
+  },
+  "Hotel.52072e3b76": {
+    "group": "Hotel",
+    "label": "Settle in",
+    "default": "Settle in"
+  },
+  "Hotel.48beda8866": {
+    "group": "Hotel",
+    "label": "Choose from the rooms available for your stay.",
+    "default": "Choose from the rooms available for your stay."
+  },
+  "Hotel.3ea6c91e24": {
+    "group": "Hotel",
+    "label": "03",
+    "default": "03"
+  },
+  "Hotel.54135155f8": {
+    "group": "Hotel",
+    "label": "Make it yours",
+    "default": "Make it yours"
+  },
+  "Hotel.154453598a": {
+    "group": "Hotel",
+    "label": "Explore available services and share any requests with the team.",
+    "default": "Explore available services and share any requests with the team."
+  },
+  "Hotel.798f861ee7": {
+    "group": "Hotel",
+    "label": "04",
+    "default": "04"
+  },
+  "Hotel.925338de78": {
+    "group": "Hotel",
+    "label": "Stay connected",
+    "default": "Stay connected"
+  },
+  "Hotel.f883ba5163": {
+    "group": "Hotel",
+    "label": "Manage eligible reservations and keep track of your stay from your guest account.",
+    "default": "Manage eligible reservations and keep track of your stay from your guest account."
+  },
+  "Location.ff71157c00": {
+    "group": "Location",
+    "label": "Arriving by air",
+    "default": "Arriving by air"
+  },
+  "Location.288e29b0eb": {
+    "group": "Location",
+    "label": "Our reservations team can share the property's address and the best route from the airport before you travel.",
+    "default": "Our reservations team can share the property's address and the best route from the airport before you travel."
+  },
+  "Location.81e1e2c4b2": {
+    "group": "Location",
+    "label": "Local transport",
+    "default": "Local transport"
+  },
+  "Location.ec66a7b7c4": {
+    "group": "Location",
+    "label": "Private transport and arrival arrangements can be arranged with our team when your stay is confirmed.",
+    "default": "Private transport and arrival arrangements can be arranged with our team when your stay is confirmed."
+  },
+  "journal.eyebrow": {
+    "group": "House Journal",
+    "label": "The house, in moments",
+    "default": "The house, in moments"
+  },
+  "journal.title": {
+    "group": "House Journal",
+    "label": "Spaces with a soul.",
+    "default": "Spaces with a soul."
+  },
+  "journal.note": {
+    "group": "House Journal",
+    "label": "An editorial collection. Explore the gallery for image details.",
+    "default": "An editorial collection. Explore the gallery for image details."
+  },
+  "journal.action": {
+    "group": "House Journal",
+    "label": "Explore the gallery",
+    "default": "Explore the gallery"
+  },
+  "Contact.faq1Question": {
+    "group": "Contact",
+    "label": "FAQ 1 question: enquiry and reservation",
+    "default": "Does an enquiry confirm a reservation?"
+  },
+  "Contact.faq1Answer": {
+    "group": "Contact",
+    "label": "FAQ 1 answer: enquiry and reservation",
+    "default": "An enquiry is a request for information. The hotel team confirms availability, rates and booking terms in writing. Signed-in guests can submit a reservation through the booking form."
+  },
+  "Contact.faq2Question": {
+    "group": "Contact",
+    "label": "FAQ 2 question: payment",
+    "default": "How can I pay for my stay?"
+  },
+  "Contact.faq2Answer": {
+    "group": "Contact",
+    "label": "FAQ 2 answer: payment",
+    "default": "Choose from the payment methods shown during booking. Card payments are completed at reception. Bank-transfer instructions are displayed when that method is available."
+  },
+  "Contact.faq3Question": {
+    "group": "Contact",
+    "label": "FAQ 3 question: hotel services",
+    "default": "Where can I see available hotel services?"
+  },
+  "Contact.faq3Answer": {
+    "group": "Contact",
+    "label": "FAQ 3 answer: hotel services",
+    "default": "Dining, wellness, activities, facilities and special offers are shown on the website as the hotel team publishes them."
+  }
+}

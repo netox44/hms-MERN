@@ -1,0 +1,1279 @@
+
+
+.dashboard-shell {
+  --gd-font: "Roboto", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --gd-canvas: #f5f0e8;
+  --gd-sidebar: #ede4d6;
+  --gd-topbar: #faf6ef;
+  --gd-surface: #fffdf9;
+  --gd-surface-soft: #f6efe4;
+  --gd-surface-muted: #eee3d3;
+  --gd-input: #ffffff;
+
+  --gd-ink: #2c1e15;
+  --gd-ink-soft: #4c372a;
+  --gd-muted: #6d584b;
+  --gd-muted-light: #877162;
+
+  --gd-accent: #4c3020;
+  --gd-accent-hover: #6b3a1c;
+  --gd-brass: #9e7340;
+  --gd-brass-soft: #dcc4ae;
+
+  --gd-border: rgba(58, 36, 25, 0.1);
+  --gd-border-strong: rgba(58, 36, 25, 0.2);
+  --gd-shadow-xs: 0 4px 14px rgba(58, 36, 25, 0.045);
+  --gd-shadow-sm: 0 12px 28px rgba(58, 36, 25, 0.075);
+  --gd-shadow-md: 0 20px 48px rgba(58, 36, 25, 0.13);
+  --gd-ease: cubic-bezier(0.22, 1, 0.36, 1);
+
+  --gd-radius-sm: 10px;
+  --gd-radius: 14px;
+  --gd-radius-lg: 18px;
+  --gd-radius-xl: 22px;
+
+  background: var(--gd-canvas) !important;
+  color: var(--gd-ink) !important;
+}
+
+.dashboard-shell,
+.dashboard-shell :where(
+  h1, h2, h3, h4, h5, h6, p, span, strong, b, small, label, legend,
+  button, input, select, textarea, table, th, td, a, li, summary, div
+) {
+  font-family: var(--gd-font) !important;
+}
+
+.dashboard-shell .sr-only {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
+}
+
+.dashboard-shell .dashboard-main,
+.dashboard-shell .dashboard-content {
+  background: var(--gd-canvas) !important;
+  color: var(--gd-ink) !important;
+}
+
+.dashboard-shell .dashboard-content > * {
+  animation: gd-panel-in 360ms var(--gd-ease) both;
+}
+
+@keyframes gd-panel-in {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 10px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+
+
+.dashboard-shell .sidebar {
+  background: var(--gd-sidebar) !important;
+  color: var(--gd-ink) !important;
+  border-right: 1px solid var(--gd-border) !important;
+  box-shadow: 6px 0 28px rgba(58, 36, 25, 0.045) !important;
+}
+
+.dashboard-shell .sidebar-brand {
+  border-bottom: 1px solid var(--gd-border) !important;
+}
+
+.dashboard-shell .sidebar-brand .logo-mark {
+  background: var(--gd-accent) !important;
+  border-color: var(--gd-accent) !important;
+  color: #fdf7ee !important;
+  border-radius: 12px !important;
+  font-family: "Cormorant Garamond", Georgia, serif !important;
+}
+
+.dashboard-shell .sidebar-brand b {
+  color: var(--gd-ink) !important;
+  font-size: 17px !important;
+  font-weight: 700 !important;
+  letter-spacing: -0.015em !important;
+}
+
+.dashboard-shell .sidebar-brand small {
+  color: var(--gd-muted) !important;
+  font-weight: 500 !important;
+}
+
+.dashboard-shell .sidebar-role {
+  background: var(--gd-surface) !important;
+  border: 1px solid var(--gd-border) !important;
+  border-radius: 999px !important;
+  color: var(--gd-accent-hover) !important;
+  font-weight: 700 !important;
+  padding: 6px 12px !important;
+}
+
+.dashboard-shell .sidebar-role-dot {
+  background: var(--gd-brass) !important;
+}
+
+.dashboard-shell .sidebar-links {
+  scrollbar-color: rgba(107, 58, 28, 0.24) transparent !important;
+}
+
+.dashboard-shell .sidebar-links::-webkit-scrollbar-thumb {
+  background: rgba(107, 58, 28, 0.24) !important;
+}
+
+.dashboard-shell .sidebar-links a {
+  color: var(--gd-ink-soft) !important;
+  border-radius: var(--gd-radius-sm) !important;
+  font-size: 13px !important;
+  font-weight: 500 !important;
+  border: 1px solid transparent !important;
+  transition:
+    background-color 200ms ease,
+    color 200ms ease,
+    border-color 200ms ease,
+    transform 200ms var(--gd-ease) !important;
+}
+
+.dashboard-shell .sidebar-links a .sidebar-link-icon {
+  color: var(--gd-brass) !important;
+  transition: transform 200ms var(--gd-ease), color 200ms ease;
+}
+
+.dashboard-shell .sidebar-links a:hover {
+  background: var(--gd-surface-soft) !important;
+  border-color: var(--gd-border) !important;
+  color: var(--gd-ink) !important;
+  transform: translateX(2px);
+}
+
+.dashboard-shell .sidebar-links a.active {
+  background: var(--gd-accent) !important;
+  border-color: var(--gd-accent) !important;
+  color: #fdf7ee !important;
+  font-weight: 600 !important;
+  box-shadow: 0 6px 16px rgba(76, 48, 32, 0.16) !important;
+}
+
+.dashboard-shell .sidebar-links a.active .sidebar-link-icon,
+.dashboard-shell .sidebar-links a.active > svg:last-child {
+  color: #edd5b8 !important;
+}
+
+.dashboard-shell .sidebar-group-toggle,
+.dashboard-shell .sidebar-group.open .sidebar-group-toggle {
+  color: var(--gd-muted) !important;
+  border-radius: var(--gd-radius-sm) !important;
+  font-weight: 700 !important;
+  transition: background-color 180ms ease, color 180ms ease;
+}
+
+.dashboard-shell .sidebar-group-toggle:hover,
+.dashboard-shell .sidebar-group.open .sidebar-group-toggle:hover {
+  background: var(--gd-surface-soft) !important;
+  color: var(--gd-ink) !important;
+}
+
+.dashboard-shell .sidebar-group-items {
+  border-left: 1.5px solid var(--gd-border-strong) !important;
+}
+
+.dashboard-shell .sidebar-footer {
+  border-top: 1px solid var(--gd-border) !important;
+}
+
+.dashboard-shell .sidebar-user strong {
+  color: var(--gd-ink) !important;
+}
+
+.dashboard-shell .sidebar-user small {
+  color: var(--gd-muted) !important;
+}
+
+.dashboard-shell .sidebar-logout {
+  background: var(--gd-surface) !important;
+  border: 1px solid var(--gd-border-strong) !important;
+  border-radius: var(--gd-radius-sm) !important;
+  color: var(--gd-ink) !important;
+  font-weight: 600 !important;
+  transition: background-color 200ms ease, border-color 200ms ease, transform 200ms var(--gd-ease);
+}
+
+.dashboard-shell .sidebar-logout:hover {
+  background: var(--gd-surface-muted) !important;
+  border-color: var(--gd-accent) !important;
+  color: var(--gd-accent) !important;
+  transform: translateY(-1px);
+}
+
+
+.dashboard-shell .dashboard-top {
+  z-index: 95 !important;
+  background: var(--gd-topbar) !important;
+  color: var(--gd-ink) !important;
+  border-bottom: 1px solid var(--gd-border) !important;
+  box-shadow: 0 4px 18px rgba(58, 36, 25, 0.04) !important;
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+}
+
+.dashboard-shell .dashboard-user-copy small {
+  color: var(--gd-accent-hover) !important;
+}
+
+.dashboard-shell .dashboard-user-copy strong {
+  color: var(--gd-ink) !important;
+  font-weight: 600 !important;
+}
+
+.dashboard-shell .dash-visit-site,
+.dashboard-shell .bell,
+.dashboard-shell .dash-menu {
+  background: var(--gd-surface) !important;
+  border: 1px solid var(--gd-border-strong) !important;
+  border-radius: 11px !important;
+  color: var(--gd-ink) !important;
+  transition:
+    background-color 200ms ease,
+    border-color 200ms ease,
+    color 200ms ease,
+    transform 200ms var(--gd-ease) !important;
+}
+
+.dashboard-shell .bell {
+  border-radius: 50% !important;
+}
+
+.dashboard-shell .dash-visit-site:hover,
+.dashboard-shell .bell:hover {
+  background: var(--gd-accent) !important;
+  border-color: var(--gd-accent) !important;
+  color: #fdf7ee !important;
+  transform: translateY(-1px);
+}
+
+.dashboard-shell .notification-badge {
+  background: var(--gd-accent-hover) !important;
+  border-color: var(--gd-surface) !important;
+  color: #fdf7ee !important;
+}
+
+.dashboard-shell .notification-popover {
+  background: var(--gd-surface) !important;
+  border: 1px solid var(--gd-border-strong) !important;
+  border-radius: var(--gd-radius-lg) !important;
+  box-shadow: var(--gd-shadow-md) !important;
+  animation: gd-pop-in 240ms var(--gd-ease) both;
+}
+
+@keyframes gd-pop-in {
+  from {
+    opacity: 0;
+    transform: translate3d(0, -6px, 0) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+.dashboard-shell .notification-popover-head,
+.dashboard-shell .view-all-notifications {
+  background: var(--gd-surface-soft) !important;
+}
+
+.dashboard-shell .notification-popover-head button {
+  background: var(--gd-surface) !important;
+  border-color: var(--gd-border-strong) !important;
+  color: var(--gd-accent-hover) !important;
+}
+
+.dashboard-shell .notification-popover-head button:hover,
+.dashboard-shell .view-all-notifications:hover {
+  background: var(--gd-accent) !important;
+  color: #fdf7ee !important;
+}
+
+
+
+.dashboard-shell .dashboard-content {
+  padding: clamp(20px, 2.8vw, 38px) !important;
+}
+
+.dashboard-shell .page-header {
+  border-bottom: 1px solid var(--gd-border) !important;
+  padding-bottom: 18px !important;
+  margin-bottom: 24px !important;
+}
+
+.dashboard-shell .dashboard-content .page-header h1,
+.dashboard-shell .dashboard-content .page-header h1:not(.grandelle-dashboard-welcome h1),
+.dashboard-shell .page-header h1 {
+  font-size: clamp(24px, 2.4vw, 32px) !important;
+  font-weight: 700 !important;
+  color: var(--gd-ink) !important;
+  letter-spacing: -0.02em !important;
+  line-height: 1.18 !important;
+}
+
+.dashboard-shell .dashboard-content .page-header p {
+  color: var(--gd-muted) !important;
+  font-size: 13.5px !important;
+  line-height: 1.65 !important;
+}
+
+.dashboard-shell .eyebrow,
+.dashboard-shell .dashboard-content .page-header .eyebrow.eyebrow {
+  color: var(--gd-accent-hover) !important;
+  font-size: 10.5px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.12em !important;
+}
+
+.dashboard-shell .grandelle-dashboard-welcome {
+  background: linear-gradient(135deg, #f4e8d6 0%, #ead6bc 100%) !important;
+  border: 1px solid rgba(158, 115, 64, 0.3) !important;
+  border-left: 4px solid var(--gd-brass) !important;
+  border-radius: var(--gd-radius-xl) !important;
+  box-shadow: var(--gd-shadow-sm) !important;
+  padding: clamp(22px, 2.8vw, 34px) !important;
+}
+
+.dashboard-shell .dashboard-content .grandelle-dashboard-welcome .eyebrow {
+  color: var(--gd-accent-hover) !important;
+}
+
+.dashboard-shell .dashboard-content .grandelle-dashboard-welcome h1 {
+  color: var(--gd-ink) !important;
+  font-size: clamp(24px, 2.5vw, 34px) !important;
+  font-weight: 700 !important;
+  letter-spacing: -0.02em !important;
+}
+
+.dashboard-shell .dashboard-content .grandelle-dashboard-welcome p {
+  color: var(--gd-ink-soft) !important;
+  font-size: 13.5px !important;
+}
+
+.dashboard-shell .grandelle-dashboard-welcome > .btn {
+  background: var(--gd-accent) !important;
+  border-color: var(--gd-accent) !important;
+  color: #fdf7ee !important;
+  border-radius: var(--gd-radius-sm) !important;
+}
+
+.dashboard-shell .grandelle-dashboard-welcome > .btn:hover {
+  background: var(--gd-accent-hover) !important;
+  border-color: var(--gd-accent-hover) !important;
+}
+
+.dashboard-shell .stats-grid,
+.dashboard-shell .grandelle-dashboard-stats {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 205px), 1fr)) !important;
+  gap: 14px !important;
+}
+
+.dashboard-shell .stat-card,
+.dashboard-shell .grandelle-dashboard-stats .stat-card {
+  background: var(--gd-surface) !important;
+  border: 1px solid var(--gd-border) !important;
+  border-radius: var(--gd-radius-lg) !important;
+  box-shadow: var(--gd-shadow-xs) !important;
+  padding: 18px !important;
+  min-height: 100px;
+  transition:
+    transform 240ms var(--gd-ease),
+    box-shadow 240ms var(--gd-ease),
+    border-color 220ms ease !important;
+}
+
+.dashboard-shell .stat-card:hover,
+.dashboard-shell .grandelle-dashboard-stats .stat-card:hover {
+  transform: translateY(-3px) !important;
+  border-color: rgba(158, 115, 64, 0.42) !important;
+  box-shadow: var(--gd-shadow-sm) !important;
+}
+
+.dashboard-shell .stat-icon,
+.dashboard-shell .grandelle-action-icon,
+.dashboard-shell .service-icon,
+.dashboard-shell .contact-message-icon {
+  transition: transform 240ms var(--gd-ease), background-color 220ms ease, color 220ms ease;
+}
+
+.dashboard-shell .stat-card:hover .stat-icon,
+.dashboard-shell .grandelle-quick-action:hover .grandelle-action-icon,
+.dashboard-shell .service-item:hover .service-icon {
+  transform: scale(1.06);
+  background: var(--gd-accent) !important;
+  color: #fdf7ee !important;
+}
+
+.dashboard-shell .stat-card strong,
+.dashboard-shell .grandelle-dashboard-stats .stat-card strong {
+  color: var(--gd-ink) !important;
+  font-size: clamp(19px, 1.55vw, 24px) !important;
+  font-weight: 700 !important;
+  line-height: 1.2 !important;
+  letter-spacing: -0.02em !important;
+  white-space: normal !important;
+}
+
+
+
+.dashboard-shell :where(
+  .dashboard-panel,
+  .form-card,
+  .detail-card,
+  .table-card,
+  .reservation-card,
+  .enquiry-card,
+  .contact-message-card,
+  .media-upload-card,
+  .housekeeping-stat-card,
+  .housekeeping-form-panel,
+  .room-type-list-panel,
+  .media-tile,
+  .cms-fieldset,
+  .booking-receipt,
+  .frontdesk-item,
+  .notification,
+  .empty-state,
+  .table-empty
+) {
+  background: var(--gd-surface) !important;
+  border: 1px solid var(--gd-border) !important;
+  border-radius: var(--gd-radius-lg) !important;
+  box-shadow: var(--gd-shadow-xs) !important;
+  color: var(--gd-ink) !important;
+}
+
+.dashboard-shell :where(
+  .reservation-card,
+  .enquiry-card,
+  .contact-message-card,
+  .task-card,
+  .billing-guest-card,
+  .media-tile,
+  .action-card,
+  .grandelle-quick-action,
+  .service-item
+) {
+  transition:
+    transform 240ms var(--gd-ease),
+    box-shadow 240ms var(--gd-ease),
+    border-color 220ms ease,
+    background-color 200ms ease !important;
+}
+
+.dashboard-shell :where(
+  .reservation-card,
+  .enquiry-card,
+  .contact-message-card,
+  .task-card,
+  .media-tile,
+  .action-card,
+  .service-item
+):hover {
+  transform: translateY(-2px) !important;
+  border-color: rgba(158, 115, 64, 0.38) !important;
+  box-shadow: var(--gd-shadow-sm) !important;
+}
+
+.dashboard-shell .dashboard-panel {
+  border-top: 1px solid var(--gd-border) !important;
+}
+
+.dashboard-shell .dashboard-content > :is(.two-col, .stats-grid, .dashboard-panel, .detail-card, .notice) + :is(.two-col, .dashboard-panel, .detail-card, .form-card) {
+  margin-top: 22px;
+}
+
+.dashboard-shell :where(.dashboard-panel, .detail-card, .enquiry-card, .form-card, .room-type-list-panel)
+  :where(.detail-card, .enquiry-message, .enquiry-details-grid > div, .service-item, .grandelle-quick-action, .feedback-reply-panel, .reservation-payment-line, .grandelle-payment-history-row) {
+  background: var(--gd-surface-soft) !important;
+  border: 1px solid var(--gd-border) !important;
+  border-radius: var(--gd-radius) !important;
+  box-shadow: none !important;
+}
+
+.dashboard-shell .enquiry-summary-grid > div {
+  background: var(--gd-surface) !important;
+  border: 1px solid var(--gd-border) !important;
+  border-radius: var(--gd-radius) !important;
+  box-shadow: var(--gd-shadow-xs) !important;
+}
+
+.dashboard-shell .filters-row,
+.dashboard-shell .enquiry-toolbar,
+.dashboard-shell .room-toolbar,
+.dashboard-shell .rooms-admin-toolbar,
+.dashboard-shell .housekeeping-manager-filters {
+  background: var(--gd-surface) !important;
+  border: 1px solid var(--gd-border) !important;
+  border-radius: var(--gd-radius-lg) !important;
+  box-shadow: var(--gd-shadow-xs) !important;
+  padding: 14px 16px !important;
+}
+
+
+.dashboard-shell .search-field,
+.dashboard-shell .dashboard-content .filters-row .search-field {
+  position: relative !important;
+  display: flex !important;
+  align-items: center !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+.dashboard-shell .search-field > svg,
+.dashboard-shell .dashboard-content .filters-row .search-field > svg {
+  position: absolute !important;
+  left: 14px !important;
+  top: 50% !important;
+  transform: translateY(-50%) !important;
+  z-index: 2 !important;
+  pointer-events: none !important;
+  color: var(--gd-muted) !important;
+}
+
+.dashboard-shell :where(
+  input:not([type="checkbox"]):not([type="radio"]):not([type="file"]),
+  select,
+  textarea
+) {
+  min-height: 44px !important;
+  border: 1px solid var(--gd-border-strong) !important;
+  border-radius: var(--gd-radius-sm) !important;
+  background: var(--gd-input) !important;
+  color: var(--gd-ink) !important;
+  font-size: 13.5px !important;
+  font-weight: 400 !important;
+  transition: border-color 180ms ease, box-shadow 180ms ease;
+}
+
+.dashboard-shell .search-field input,
+.dashboard-shell .dashboard-content .filters-row .search-field input {
+  width: 100% !important;
+  padding-left: 42px !important;
+  border: 1px solid var(--gd-border-strong) !important;
+  border-radius: var(--gd-radius-sm) !important;
+  background: var(--gd-input) !important;
+}
+
+.dashboard-shell input[type="file"] {
+  min-height: 44px !important;
+  padding: 9px 12px !important;
+  border: 1px dashed var(--gd-border-strong) !important;
+  border-radius: var(--gd-radius-sm) !important;
+  background: var(--gd-surface-soft) !important;
+  color: var(--gd-ink-soft) !important;
+}
+
+.dashboard-shell :where(label, legend) {
+  color: var(--gd-ink-soft) !important;
+  font-size: 12px !important;
+  font-weight: 500 !important;
+}
+
+.dashboard-shell :where(.btn, button.btn) {
+  min-height: 40px;
+  border-radius: var(--gd-radius-sm) !important;
+  font-size: 13px !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.01em !important;
+  transition:
+    transform 180ms var(--gd-ease),
+    background-color 180ms ease,
+    border-color 180ms ease,
+    box-shadow 180ms ease !important;
+}
+
+.dashboard-shell :where(.btn, button.btn):hover:not(:disabled) {
+  transform: translateY(-1px);
+}
+
+.dashboard-shell :where(.btn, button.btn):active:not(:disabled) {
+  transform: translateY(0) scale(0.985);
+}
+
+.dashboard-shell .btn-primary,
+.dashboard-shell .btn-gold {
+  background: var(--gd-accent) !important;
+  border: 1px solid var(--gd-accent) !important;
+  color: #fdf7ee !important;
+  box-shadow: 0 6px 16px rgba(76, 48, 32, 0.16) !important;
+}
+
+.dashboard-shell .btn-primary:hover:not(:disabled),
+.dashboard-shell .btn-gold:hover:not(:disabled) {
+  background: var(--gd-accent-hover) !important;
+  border-color: var(--gd-accent-hover) !important;
+  box-shadow: 0 10px 22px rgba(76, 48, 32, 0.22) !important;
+}
+
+.dashboard-shell .btn-outline,
+.dashboard-shell .btn-secondary {
+  background: var(--gd-surface) !important;
+  border: 1px solid var(--gd-border-strong) !important;
+  color: var(--gd-ink) !important;
+  box-shadow: none !important;
+}
+
+.dashboard-shell .btn-outline:hover:not(:disabled),
+.dashboard-shell .btn-secondary:hover:not(:disabled) {
+  background: var(--gd-surface-soft) !important;
+  border-color: var(--gd-accent) !important;
+}
+
+
+
+.dashboard-shell .service-catalog {
+  display: grid !important;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)) !important;
+  gap: 16px !important;
+}
+
+.dashboard-shell .two-col .service-catalog,
+.dashboard-shell .room-type-list-panel .service-catalog {
+  grid-template-columns: minmax(0, 1fr) !important;
+  gap: 12px !important;
+}
+
+.dashboard-shell .service-item {
+  display: grid !important;
+  grid-template-columns: 44px minmax(0, 1fr) !important;
+  align-items: start !important;
+  gap: 12px 14px !important;
+  padding: 18px !important;
+}
+
+.dashboard-shell .service-item > div:nth-child(2) {
+  min-width: 0;
+}
+
+.dashboard-shell .service-item .eyebrow {
+  display: block !important;
+  margin: 0 0 4px !important;
+  letter-spacing: 0.1em !important;
+  white-space: normal !important;
+  word-break: normal !important;
+}
+
+.dashboard-shell .service-item h3 {
+  margin: 0 0 6px !important;
+  font-size: 16.5px !important;
+  font-weight: 700 !important;
+  line-height: 1.3 !important;
+  color: var(--gd-ink) !important;
+}
+
+.dashboard-shell .service-item p {
+  margin: 0 !important;
+  font-size: 13px !important;
+  line-height: 1.55 !important;
+  color: var(--gd-muted) !important;
+  overflow-wrap: break-word !important;
+  word-break: normal !important;
+}
+
+.dashboard-shell .service-item .service-action {
+  grid-column: 1 / -1 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  flex-wrap: wrap !important;
+  gap: 10px !important;
+  margin-top: 6px !important;
+  padding-top: 12px !important;
+  border-top: 1px solid var(--gd-border) !important;
+}
+
+.dashboard-shell .service-item .service-action strong {
+  color: var(--gd-ink) !important;
+  font-size: 15px !important;
+  font-weight: 700 !important;
+}
+
+.dashboard-shell .service-item .service-action > .btn,
+.dashboard-shell .service-item .service-action > .status {
+  margin-left: auto;
+}
+
+
+
+.dashboard-shell .reservation-card {
+  padding: 0 !important;
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) minmax(170px, 215px) !important;
+  align-items: stretch !important;
+  gap: 0 !important;
+  overflow: hidden !important;
+}
+
+.dashboard-shell .reservation-main {
+  min-width: 0;
+  padding: 20px 24px !important;
+}
+
+.dashboard-shell .reservation-side {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-end !important;
+  justify-content: center !important;
+  gap: 10px !important;
+  padding: 20px 24px !important;
+  background: var(--gd-surface-soft) !important;
+  border-left: 1px solid var(--gd-border) !important;
+  text-align: right;
+}
+
+.dashboard-shell .reservation-side > strong {
+  color: var(--gd-ink) !important;
+  font-size: clamp(19px, 1.7vw, 22px) !important;
+  font-weight: 700 !important;
+}
+
+
+
+.dashboard-shell .table-wrap,
+.dashboard-shell .rooms-admin-table-shell,
+.dashboard-shell .housekeeping-task-table-shell {
+  background: var(--gd-surface) !important;
+  border: 1px solid var(--gd-border) !important;
+  border-radius: var(--gd-radius-lg) !important;
+  box-shadow: var(--gd-shadow-xs) !important;
+  overflow-x: auto !important;
+}
+
+.dashboard-shell table th {
+  background: var(--gd-surface-soft) !important;
+  color: var(--gd-muted) !important;
+  border-bottom: 1px solid var(--gd-border) !important;
+  font-size: 11px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.06em !important;
+}
+
+.dashboard-shell table td {
+  color: var(--gd-ink-soft) !important;
+  border-bottom: 1px solid rgba(58, 36, 25, 0.065) !important;
+  font-size: 13px !important;
+  vertical-align: middle !important;
+  transition: background-color 160ms ease;
+}
+
+.dashboard-shell table tbody tr:nth-child(even) td {
+  background: rgba(246, 239, 228, 0.48) !important;
+}
+
+.dashboard-shell table tbody tr:hover td {
+  background: var(--gd-surface-soft) !important;
+}
+
+.dashboard-shell .status,
+.dashboard-shell .role-pill {
+  border-radius: 999px !important;
+  padding: 4px 10px !important;
+  font-size: 10.5px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.03em !important;
+}
+
+
+
+.dashboard-shell .housekeeping-form-panel {
+  background: var(--gd-surface) !important;
+  border: 1px solid var(--gd-border) !important;
+  border-radius: var(--gd-radius-lg) !important;
+  box-shadow: var(--gd-shadow-sm) !important;
+  padding: clamp(20px, 2.4vw, 28px) !important;
+  margin-bottom: 22px !important;
+  animation: gd-panel-in 280ms var(--gd-ease) both;
+}
+
+.dashboard-shell .housekeeping-form-panel::before {
+  display: none !important;
+}
+
+.dashboard-shell .housekeeping-form-panel h2 {
+  color: var(--gd-ink) !important;
+  font-family: var(--gd-font) !important;
+  font-size: 20px !important;
+  font-weight: 700 !important;
+}
+
+.dashboard-shell .housekeeping-form-panel label,
+.dashboard-shell .housekeeping-form-panel .housekeeping-form-grid label {
+  color: var(--gd-ink-soft) !important;
+  font-size: 12px !important;
+  font-weight: 500 !important;
+  text-transform: none !important;
+  letter-spacing: 0 !important;
+}
+
+.dashboard-shell .housekeeping-form-panel :where(input, select, textarea) {
+  background: var(--gd-input) !important;
+  color: var(--gd-ink) !important;
+  border: 1px solid var(--gd-border-strong) !important;
+  border-radius: var(--gd-radius-sm) !important;
+  box-shadow: none !important;
+}
+
+.dashboard-shell .housekeeping-form-panel .housekeeping-form-actions {
+  border-top: 1px solid var(--gd-border) !important;
+}
+
+.dashboard-shell .housekeeping-form-panel .housekeeping-form-actions button[type="button"] {
+  background: var(--gd-surface) !important;
+  border: 1px solid var(--gd-border-strong) !important;
+  color: var(--gd-ink) !important;
+  border-radius: var(--gd-radius-sm) !important;
+}
+
+.dashboard-shell .housekeeping-form-panel .housekeeping-form-actions button[type="submit"] {
+  background: var(--gd-accent) !important;
+  border: 1px solid var(--gd-accent) !important;
+  color: #fdf7ee !important;
+  border-radius: var(--gd-radius-sm) !important;
+}
+
+.dashboard-shell .modal {
+  padding: 0 !important;
+  border-radius: var(--gd-radius-xl) !important;
+  background: var(--gd-surface) !important;
+  border: 1px solid var(--gd-border-strong) !important;
+  box-shadow: var(--gd-shadow-md) !important;
+  animation: gd-pop-in 260ms var(--gd-ease) both;
+}
+
+.dashboard-shell .modal-head {
+  padding: 18px 24px !important;
+  background: var(--gd-surface-soft) !important;
+  border-bottom: 1px solid var(--gd-border) !important;
+}
+
+.dashboard-shell .modal > form,
+.dashboard-shell .modal-body {
+  padding: 22px 24px 24px !important;
+}
+
+.dashboard-shell .room-form label input,
+.dashboard-shell .room-form label select,
+.dashboard-shell .room-form label textarea {
+  background: var(--gd-input) !important;
+  color: var(--gd-ink) !important;
+  border-color: var(--gd-border-strong) !important;
+  margin-top: 0 !important;
+}
+
+.dashboard-shell .enquiry-assign-group {
+  display: flex;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.dashboard-shell .enquiry-assign-group label {
+  display: grid;
+  gap: 6px;
+  min-width: 195px;
+}
+
+.dashboard-shell .enquiry-card-actions {
+  align-items: flex-end !important;
+}
+
+.dashboard-shell .enquiry-card-actions > label {
+  display: grid;
+  gap: 6px;
+  width: min(220px, 100%) !important;
+}
+
+.dashboard-shell .contact-message-title :is(h2, h3) {
+  color: var(--gd-ink) !important;
+  font-size: 16.5px !important;
+  font-weight: 700 !important;
+  margin: 0 !important;
+}
+
+.dashboard-shell .contact-reply-modal {
+  background: var(--gd-surface) !important;
+  border-radius: var(--gd-radius-xl) !important;
+}
+
+.dashboard-shell .cms-tabs {
+  background: var(--gd-surface-soft) !important;
+  border: 1px solid var(--gd-border) !important;
+  border-radius: var(--gd-radius) !important;
+  padding: 6px !important;
+  margin-bottom: 18px !important;
+}
+
+.dashboard-shell .cms-tabs button {
+  border-radius: var(--gd-radius-sm) !important;
+  font-weight: 500 !important;
+  transition: background-color 180ms ease, color 180ms ease, transform 180ms ease;
+}
+
+.dashboard-shell .cms-tabs button[aria-selected="true"] {
+  background: var(--gd-accent) !important;
+  color: #fdf7ee !important;
+  border-color: var(--gd-accent) !important;
+  font-weight: 600 !important;
+}
+
+.dashboard-shell .cms-savebar {
+  background: var(--gd-surface) !important;
+  border: 1px solid var(--gd-border-strong) !important;
+  border-radius: var(--gd-radius-lg) !important;
+  box-shadow: var(--gd-shadow-sm) !important;
+}
+
+.dashboard-shell .dashboard-panel > .modal-actions {
+  justify-content: space-between;
+  border-top: 1px solid var(--gd-border);
+  margin-top: 18px;
+  padding-top: 16px;
+}
+
+
+
+.dashboard-shell .frontdesk-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.dashboard-shell .frontdesk-toolbar-search {
+  flex: 1 1 260px;
+  max-width: 420px;
+}
+
+.dashboard-shell .frontdesk-list {
+  display: grid;
+  gap: 12px;
+}
+
+.dashboard-shell .frontdesk-item {
+  border-radius: var(--gd-radius-lg) !important;
+  overflow: hidden;
+  transition: border-color 180ms ease, box-shadow 180ms ease;
+}
+
+.dashboard-shell .frontdesk-item.open {
+  border-color: var(--gd-brass) !important;
+  box-shadow: var(--gd-shadow-sm) !important;
+}
+
+.dashboard-shell .frontdesk-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px 18px;
+  padding: 16px 18px;
+  cursor: default;
+}
+
+.dashboard-shell .frontdesk-row:hover {
+  background: transparent;
+}
+
+.dashboard-shell .frontdesk-row-info {
+  display: grid;
+  gap: 5px;
+  min-width: 0;
+  flex: 1 1 260px;
+}
+
+.dashboard-shell .frontdesk-row-title {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.dashboard-shell .frontdesk-row-title strong {
+  color: var(--gd-ink);
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.dashboard-shell .frontdesk-row-meta {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  color: var(--gd-muted);
+  font-size: 12.5px;
+}
+
+.dashboard-shell .frontdesk-row-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.dashboard-shell .frontdesk-expanded-form {
+  display: grid;
+  gap: 16px;
+  padding: 18px;
+  border-top: 1px solid var(--gd-border);
+  background: var(--gd-surface-soft);
+  animation: gd-panel-in 260ms var(--gd-ease) both;
+}
+
+.dashboard-shell .frontdesk-bill-panel {
+  display: grid;
+  gap: 12px;
+  padding: 16px;
+  background: var(--gd-surface);
+  border: 1px solid var(--gd-border);
+  border-radius: var(--gd-radius);
+}
+
+.dashboard-shell .frontdesk-bill-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.dashboard-shell .frontdesk-bill-head > div {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--gd-ink);
+  font-size: 14px;
+}
+
+.dashboard-shell .frontdesk-bill-alert {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.dashboard-shell .frontdesk-bill-alert p {
+  margin: 0;
+  flex: 1 1 240px;
+}
+
+.dashboard-shell .frontdesk-submit-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px 16px;
+}
+
+.dashboard-shell .billing-workspace {
+  display: grid;
+  grid-template-columns: minmax(280px, 0.9fr) minmax(0, 1.35fr);
+  align-items: start;
+  gap: 20px;
+}
+
+.dashboard-shell .billing-guest-column,
+.dashboard-shell .billing-folio-column {
+  min-width: 0;
+}
+
+.dashboard-shell .billing-folio-column {
+  position: sticky;
+  top: 94px;
+}
+
+.dashboard-shell .billing-search {
+  display: block;
+  margin-bottom: 14px;
+}
+
+.dashboard-shell .billing-guest-list {
+  display: grid;
+  gap: 12px;
+}
+
+.dashboard-shell .billing-guest-card {
+  padding: 16px !important;
+  cursor: default !important;
+  background: var(--gd-surface-soft) !important;
+}
+
+.dashboard-shell .billing-guest-card.is-selected {
+  background: #f5ebd9 !important;
+  border-color: var(--gd-brass) !important;
+  box-shadow: inset 0 0 0 1px var(--gd-brass) !important;
+}
+
+.dashboard-shell .billing-guest-card-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.dashboard-shell .billing-folio-stack {
+  display: grid;
+  gap: 18px;
+}
+
+.dashboard-shell .tasks-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+  gap: 14px;
+}
+
+.dashboard-shell .task-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 18px !important;
+}
+
+.dashboard-shell .task-card h2,
+.dashboard-shell .task-card h3 {
+  margin: 4px 0 0;
+  font-size: 17px !important;
+  font-weight: 700 !important;
+}
+
+.dashboard-shell .task-card-badges {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.dashboard-shell .task-card-actions {
+  margin-top: auto;
+  padding-top: 10px;
+  border-top: 1px solid var(--gd-border);
+}
+
+.dashboard-shell .service-requests-table {
+  min-width: 980px;
+}
+
+.dashboard-shell .service-request-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.dashboard-shell .service-assign-inline {
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: 6px;
+  width: 100%;
+  min-width: 210px;
+}
+
+.dashboard-shell .service-assign-inline select {
+  min-height: 34px !important;
+  padding: 5px 10px !important;
+  font-size: 12px !important;
+}
+
+
+
+@media (max-width: 1120px) {
+  .dashboard-shell .billing-workspace {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .dashboard-shell .billing-folio-column {
+    position: static;
+  }
+}
+
+@media (max-width: 900px) {
+  .dashboard-shell .sidebar {
+    background: var(--gd-sidebar) !important;
+  }
+
+  .dashboard-shell .reservation-card {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+
+  .dashboard-shell .reservation-side {
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    border-left: 0 !important;
+    border-top: 1px solid var(--gd-border) !important;
+    text-align: left;
+  }
+}
+
+@media (max-width: 720px) {
+  .dashboard-shell .dashboard-content {
+    padding: 16px !important;
+  }
+
+  .dashboard-shell .service-catalog {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+
+  .dashboard-shell .enquiry-assign-group {
+    width: 100%;
+  }
+
+  .dashboard-shell .enquiry-assign-group label {
+    flex: 1 1 180px;
+  }
+
+  .dashboard-shell .enquiry-card-actions > label {
+    width: 100% !important;
+  }
+
+  .dashboard-shell .modal > form,
+  .dashboard-shell .modal-body {
+    padding: 18px !important;
+  }
+
+  .dashboard-shell .frontdesk-row {
+    padding: 14px;
+  }
+
+  .dashboard-shell .frontdesk-row-actions {
+    width: 100%;
+    justify-content: space-between;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dashboard-shell .dashboard-content > *,
+  .dashboard-shell .notification-popover,
+  .dashboard-shell .modal,
+  .dashboard-shell .housekeeping-form-panel,
+  .dashboard-shell .frontdesk-expanded-form {
+    animation: none !important;
+  }
+
+  .dashboard-shell :where(
+    .stat-card, .reservation-card, .enquiry-card, .contact-message-card,
+    .task-card, .media-tile, .action-card, .service-item, .btn, .sidebar-links a
+  ):hover {
+    transform: none !important;
+  }
+}

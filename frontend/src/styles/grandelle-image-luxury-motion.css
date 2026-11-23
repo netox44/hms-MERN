@@ -1,0 +1,262 @@
+
+
+
+:root {
+  --grandelle-image-ease: cubic-bezier(.22, .61, .36, 1);
+  --grandelle-image-duration: 1.35s;
+  --grandelle-image-hover-scale: 1.035;
+  --grandelle-image-shine-duration: 1.6s;
+}
+
+
+.room-card,
+.room-card__image,
+.room-card .room-image,
+.gallery-card,
+.gallery-item,
+.experience-card,
+.experience-card__image,
+.dining-card,
+.dining-card__image,
+.spa-card,
+.spa-card__image,
+.service-card,
+.service-card__image,
+.destination-card,
+.destination-card__image,
+.estate-card,
+.estate-card__image,
+.image-card,
+.image-card__media,
+.media-card,
+.media-card__image,
+[class*="room"] .image-wrap,
+[class*="gallery"] .image-wrap,
+[class*="experience"] .image-wrap,
+[class*="dining"] .image-wrap,
+[class*="spa"] .image-wrap {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+
+.room-card img,
+.room-card__image img,
+.room-card .room-image img,
+.gallery-card img,
+.gallery-item img,
+.experience-card img,
+.experience-card__image img,
+.dining-card img,
+.dining-card__image img,
+.spa-card img,
+.spa-card__image img,
+.service-card img,
+.service-card__image img,
+.destination-card img,
+.destination-card__image img,
+.estate-card img,
+.estate-card__image img,
+.image-card img,
+.image-card__media img,
+.media-card img,
+.media-card__image img,
+[class*="room"] .image-wrap img,
+[class*="gallery"] .image-wrap img,
+[class*="experience"] .image-wrap img,
+[class*="dining"] .image-wrap img,
+[class*="spa"] .image-wrap img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scale(1.015);
+  transform-origin: center;
+  transition:
+    transform var(--grandelle-image-duration) var(--grandelle-image-ease),
+    filter var(--grandelle-image-duration) var(--grandelle-image-ease);
+  will-change: transform;
+  backface-visibility: hidden;
+}
+
+
+@media (prefers-reduced-motion: no-preference) {
+  .room-card img,
+  .room-card__image img,
+  .room-card .room-image img,
+  .gallery-card img,
+  .gallery-item img,
+  .experience-card img,
+  .experience-card__image img,
+  .dining-card img,
+  .dining-card__image img,
+  .spa-card img,
+  .spa-card__image img,
+  .service-card img,
+  .service-card__image img,
+  .destination-card img,
+  .destination-card__image img,
+  .estate-card img,
+  .estate-card__image img,
+  .image-card img,
+  .image-card__media img,
+  .media-card img,
+  .media-card__image img,
+  [class*="room"] .image-wrap img,
+  [class*="gallery"] .image-wrap img,
+  [class*="experience"] .image-wrap img,
+  [class*="dining"] .image-wrap img,
+  [class*="spa"] .image-wrap img {
+    animation: grandelle-image-breathe 42s ease-in-out infinite alternate;
+  }
+
+  .room-card:hover img,
+  .room-card__image:hover img,
+  .gallery-card:hover img,
+  .gallery-item:hover img,
+  .experience-card:hover img,
+  .dining-card:hover img,
+  .spa-card:hover img,
+  .service-card:hover img,
+  .destination-card:hover img,
+  .estate-card:hover img,
+  .image-card:hover img,
+  .media-card:hover img,
+  [class*="room"] .image-wrap:hover img,
+  [class*="gallery"] .image-wrap:hover img,
+  [class*="experience"] .image-wrap:hover img,
+  [class*="dining"] .image-wrap:hover img,
+  [class*="spa"] .image-wrap:hover img {
+    animation-play-state: paused;
+    transform: scale(var(--grandelle-image-hover-scale));
+    filter: saturate(1.035) contrast(1.015);
+  }
+}
+
+@keyframes grandelle-image-breathe {
+  0% {
+    transform: scale(1.015);
+  }
+  100% {
+    transform: scale(1.055);
+  }
+}
+
+
+.room-card__image::after,
+.gallery-card::after,
+.gallery-item::after,
+.experience-card__image::after,
+.dining-card__image::after,
+.spa-card__image::after,
+.service-card__image::after,
+.destination-card__image::after,
+.estate-card__image::after,
+.image-card__media::after,
+.media-card__image::after {
+  content: "";
+  position: absolute;
+  z-index: 2;
+  inset: -35% auto -35% -75%;
+  width: 42%;
+  pointer-events: none;
+  opacity: 0;
+  transform: skewX(-18deg);
+  background: linear-gradient(
+    105deg,
+    transparent 0%,
+    rgb(255 249 231 / 0%) 28%,
+    rgb(255 249 231 / 20%) 49%,
+    rgb(255 255 255 / 9%) 56%,
+    transparent 78%
+  );
+  transition:
+    inset var(--grandelle-image-shine-duration) var(--grandelle-image-ease),
+    opacity .55s ease;
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .room-card:hover .room-card__image::after,
+  .gallery-card:hover::after,
+  .gallery-item:hover::after,
+  .experience-card:hover .experience-card__image::after,
+  .dining-card:hover .dining-card__image::after,
+  .spa-card:hover .spa-card__image::after,
+  .service-card:hover .service-card__image::after,
+  .destination-card:hover .destination-card__image::after,
+  .estate-card:hover .estate-card__image::after,
+  .image-card:hover .image-card__media::after,
+  .media-card:hover .media-card__image::after {
+    inset: -35% -75% -35% auto;
+    opacity: 1;
+  }
+}
+
+
+.room-card,
+.gallery-card,
+.gallery-item,
+.experience-card,
+.dining-card,
+.spa-card,
+.service-card,
+.destination-card,
+.estate-card,
+.image-card,
+.media-card {
+  transform: none;
+}
+
+
+@media (hover: none) {
+  .room-card img,
+  .room-card__image img,
+  .gallery-card img,
+  .gallery-item img,
+  .experience-card img,
+  .dining-card img,
+  .spa-card img,
+  .service-card img,
+  .destination-card img,
+  .estate-card img,
+  .image-card img,
+  .media-card img {
+    transition-duration: 1.8s;
+  }
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+  .room-card img,
+  .room-card__image img,
+  .gallery-card img,
+  .gallery-item img,
+  .experience-card img,
+  .dining-card img,
+  .spa-card img,
+  .service-card img,
+  .destination-card img,
+  .estate-card img,
+  .image-card img,
+  .media-card img {
+    animation: none !important;
+    transform: none !important;
+    transition: none !important;
+    will-change: auto;
+  }
+
+  .room-card__image::after,
+  .gallery-card::after,
+  .gallery-item::after,
+  .experience-card__image::after,
+  .dining-card__image::after,
+  .spa-card__image::after,
+  .service-card__image::after,
+  .destination-card__image::after,
+  .estate-card__image::after,
+  .image-card__media::after,
+  .media-card__image::after {
+    display: none !important;
+  }
+}
