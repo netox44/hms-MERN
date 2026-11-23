@@ -76,6 +76,12 @@ app.use(
         return callback(null, true);
       }
       if (allowedOrigins.includes(cleanOrigin)) return callback(null, true);
+      const isLocalDevOrigin =
+        /^http:\/\/(localhost|127\.0\.0\.1|\[::1\])(:\d+)?$/i.test(cleanOrigin) ||
+        /^http:\/\/(10\.\d{1,3}\.\d{1,3}\.\d{1,3}|192\.168\.\d{1,3}\.\d{1,3}|172\.(1[6-9]|2\d|3[01])\.\d{1,3}\.\d{1,3})(:\d+)?$/i.test(cleanOrigin);
+      if (process.env.NODE_ENV !== "production" && isLocalDevOrigin) {
+        return callback(null, true);
+      }
       const isVercelOrigin = /^https:\/\/[a-z0-9-]+(?:\.[a-z0-9-]+)*\.vercel\.app$/i.test(cleanOrigin);
       if (isVercelOrigin && process.env.ALLOW_VERCEL_ORIGINS !== "false") {
         return callback(null, true);
