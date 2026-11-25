@@ -44,23 +44,12 @@ A live MongoDB integration test and a browser-based end-to-end test were not run
 
 ## Environment and local run
 
-The archive intentionally excludes `.env` files, `node_modules`, `.git`, and the generated `frontend/dist` folder.
-Keep your existing local `backend/.env` and frontend environment configuration unchanged.
-
-Install dependencies from each package folder if required:
+The project now starts both applications from its root folder:
 
 ```bash
-cd backend
-npm install
 npm run dev
 ```
 
-In another terminal:
+The launcher installs missing frontend/backend dependencies on first use, starts the API on port `5000`, and starts Vite on port `5173`. Open `http://localhost:5173`.
 
-```bash
-cd frontend
-npm install
-npm run dev
-```
-
-For Vercel, deploy using the existing frontend/backend project configuration and environment variables.
+The frontend uses `VITE_API_URL=/api`; Vite forwards requests to the local backend. The backend reads MongoDB and authentication settings from `backend/.env`. Keep that file private and make sure its MongoDB URI points to the database containing your Grandelle records. Check `http://127.0.0.1:5000/api/health` and confirm the database status is `connected` before testing login.

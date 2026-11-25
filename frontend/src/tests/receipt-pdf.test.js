@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { getBookingReceiptDetails } from "../src/utils/receiptPdf.js";
+import { getBookingReceiptDetails } from "../utils/receiptPdf.js";
 
 const offerBooking = {
   reference: "OF-RECEIPT-01",

@@ -27,7 +27,7 @@ const validateEnv = () => {
  
   if (isProduction && !hasMongoUri()) invalid.push("MONGO_URI");
   if (isProduction && origins.length === 0) {
-    console.warn("FRONTEND_URL and CLIENT_URL are not set. Vercel-hosted frontends are still allowed; set both for custom domains.");
+    console.warn("FRONTEND_URL and CLIENT_URL are not set. set them to the local frontend origin for local development.");
   }
 
   if (process.env.PORT && (!Number.isInteger(Number(process.env.PORT)) || Number(process.env.PORT) < 1 || Number(process.env.PORT) > 65535)) {
